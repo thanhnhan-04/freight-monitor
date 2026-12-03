@@ -1,47 +1,68 @@
 {
-  "updated": "2026-12-02T19:47:34Z",
+  "updated": "2026-12-03T23:22:15Z",
   "series": [
     {
       "key": "rwtc",
       "name": "Dầu thô WTI (giao ngay)",
       "unit": "$/bbl",
-      "error": "The read operation timed out"
+      "value": 86.72,
+      "date": "2026-12-01",
+      "chg": 3.95,
+      "chgPct": 4.77
     },
     {
       "key": "rbrte",
       "name": "Dầu Brent (giao ngay)",
       "unit": "$/bbl",
-      "error": "The read operation timed out"
+      "value": 98.28,
+      "date": "2026-12-01",
+      "chg": -0.85,
+      "chgPct": -0.86
     },
     {
       "key": "wcestus1",
       "name": "Tồn kho dầu thô Mỹ",
       "unit": "nghìn bbl",
-      "error": "The read operation timed out"
+      "value": 422194.0,
+      "date": "2026-11-27",
+      "chg": 3288.0,
+      "chgPct": 0.78
     },
     {
       "key": "wgtstus1",
       "name": "Tồn kho xăng Mỹ",
       "unit": "nghìn bbl",
-      "error": "The read operation timed out"
+      "value": 218820.0,
+      "date": "2026-11-27",
+      "chg": 1138.0,
+      "chgPct": 0.52
     },
     {
       "key": "wdistus1",
       "name": "Tồn kho diesel/distillate Mỹ",
       "unit": "nghìn bbl",
-      "error": "The read operation timed out"
+      "value": 106809.0,
+      "date": "2026-11-27",
+      "chg": 1193.0,
+      "chgPct": 1.13
     },
     {
       "key": "wprstus1",
       "name": "Tồn kho propane Mỹ",
       "unit": "nghìn bbl",
-      "error": "The read operation timed out"
+      "value": 101593.0,
+      "date": "2026-11-27",
+      "chg": -1598.0,
+      "chgPct": -1.55
     },
     {
       "key": "wcrexus2",
       "name": "Xuất khẩu dầu thô Mỹ",
       "unit": "nghìn bbl/ngày",
-      "error": "The read operation timed out"
+      "value": 3722.0,
+      "date": "2026-11-27",
+      "chg": 453.0,
+      "chgPct": 13.86
     }
   ]
 }
