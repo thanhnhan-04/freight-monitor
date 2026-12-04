@@ -1,59 +1,86 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "published": "2026-12-03T22:00:59+00:00",
-      "d": "03/12",
-      "s": "dry",
-      "t": "Baltic Dry Index Hits Over 2-Month High",
-      "x": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, advanced for a second session on Thursday, rising by 2.8% to its highest since September 28 at 3,229 points. The...",
+      "published": "2026-12-04T11:00:49+00:00",
+      "d": "04/12",
+      "s": "lpg",
+      "t": "Trelleborg Safety Link technology supports world-first commercial green ammonia bunkering",
+      "x": "Trelleborg Marine and Infrastructure, a global leader in critical solutions for maritime, port and built infrastructure, supplied its Universal Safety Link (USL) for both vessels involved in what has been reported as...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-hits-over-2-month-high/"
+      "url": "https://www.hellenicshippingnews.com/trelleborg-safety-link-technology-supports-world-first-commercial-green-ammonia-bunkering/"
     },
     {
-      "published": "2026-12-03T22:00:59+00:00",
-      "d": "03/12",
+      "published": "2026-12-04T11:00:39+00:00",
+      "d": "04/12",
+      "s": "macro",
+      "t": "Rotterdam tops EU sea ports as 2025 freight remains stable",
+      "x": "In 2025, EU sea ports handled around 3.4 billion tonnes of freight (total gross weight), remaining relatively stable compared with 2024 (+0.4%). The top 3 maritime freight transport ports also remained unchanged, with...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/rotterdam-tops-eu-sea-ports-as-2025-freight-remains-stable/"
+    },
+    {
+      "published": "2026-12-04T11:00:37+00:00",
+      "d": "04/12",
+      "s": "macro",
+      "t": "Congress moves to roll back California standards for clean, fuel-efficient technology at ports",
+      "x": "The U.S. Senate voted Thursday to roll back federal approvals for the latest amendments to California’s At-Berth and Commercial Harbor Craft programs. The disapproval resolutions, which were brought under the...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/congress-moves-to-roll-back-california-standards-for-clean-fuel-efficient-technology-at-ports/"
+    },
+    {
+      "published": "2026-12-04T11:00:35+00:00",
+      "d": "04/12",
+      "s": "macro",
+      "t": "Global soybean trade may shift as China’s imports seen falling",
+      "x": "Global soybean trade flows could shift in marketing year 2026-27 as China’s import demand weakens and Brazilian supplies tighten, even as higher US production supports increased exports, traders, exporters and other...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/global-soybean-trade-may-shift-as-chinas-imports-seen-falling/"
+    },
+    {
+      "published": "2026-12-04T11:00:33+00:00",
+      "d": "04/12",
+      "s": "macro",
+      "t": "Copper Retreats on Renewed AI-Driven Selloff",
+      "x": "Copper futures fell below $5.50 per pound on Friday, pulling back from near two-week highs as global technology stocks came under renewed selling pressure following reports that OpenAI was falling short of its...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/copper-retreats-on-renewed-ai-driven-selloff/"
+    },
+    {
+      "published": "2026-12-04T11:00:31+00:00",
+      "d": "04/12",
       "s": "crude",
-      "t": "Tanker Demand Could Receive Further Boost From Venezuela’s Trade",
-      "x": "The tanker market could be set for additional demand boost, as a result of Venezuelan oil to the global market. In its latest weekly report, shipbroker Xclusiv said that “Venezuela’s re-emergence as a major crude oil...",
+      "t": "Oil set for strongest weekly gain since October as Hormuz tensions persist",
+      "x": "Oil prices were little changed on Friday but remained on track for their strongest weekly advance since October, as escalating attacks on commercial shipping around the Strait of Hormuz and tensions between Washington...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/tanker-demand-could-receive-further-boost-from-venezuelas-trade/"
+      "url": "https://www.hellenicshippingnews.com/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist/"
     },
     {
-      "published": "2026-12-03T22:00:58+00:00",
-      "d": "03/12",
-      "s": "product",
-      "t": "MR2 markets are finding their floor",
-      "x": "Rates fell steeply on both sides of the world from their October peaks. In the Pacific, Ulsan–Singapore fell by nearly 60% from its mid-October peak and Singapore–Sydney by around 45%. In the Atlantic, TC14...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/mr2-markets-are-finding-their-floor/"
+      "published": "2026-12-04T09:40:35+00:00",
+      "d": "04/12",
+      "s": "crude",
+      "t": "Iran’s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+      "x": "Iran's Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
     },
     {
-      "published": "2026-12-03T22:00:57+00:00",
-      "d": "03/12",
-      "s": "macro",
-      "t": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
-      "x": "Two in every five shadow fleet tankers diverted around Great Britain over November to avoid the English Channel and greater regulatory and naval scrutiny as they sailed to and from Russian Baltic ports to load oil...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/"
-    },
-    {
-      "published": "2026-12-03T22:00:49+00:00",
-      "d": "03/12",
-      "s": "macro",
-      "t": "ENGINE: Americas Bunker Fuel Availability Outlook",
-      "x": "North America Bunker demand has been strong in the US Gulf Coast’s port of Houston, and prompt supply is tight, a trader said. VLSFO and HSFO need lead times of 5-6 days, while most suppliers can deliver LSMGO in under...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/engine-americas-bunker-fuel-availability-outlook-129/"
-    },
-    {
-      "published": "2026-12-03T22:00:47+00:00",
-      "d": "03/12",
+      "published": "2026-12-04T06:00:00+00:00",
+      "d": "04/12",
       "s": "dry",
-      "t": "Diana Shipping Inc. Announces Time Charter Contract for m/v Newport News with Glencore",
-      "x": "Diana Shipping Inc., a global shipping company specializing in the ownership and bareboat charter-in of dry bulk vessels, announced that, through a separate wholly-owned subsidiary, it has entered into a time charter...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-time-charter-contract-for-m-v-newport-news-with-glencore/"
+      "t": "Open-hatch bulker capacity set to double",
+      "x": "China’s emergence as a major exporter of dry bulk and breakbulk cargoes is driving a revival of open-hatch bulkers, with the next generation of ships threatening to blur the boundaries between several traditional...",
+      "su": "Splash247",
+      "url": "https://splash247.com/open-hatch-bulker-capacity-set-to-double/"
+    },
+    {
+      "published": "2026-12-04T05:30:07+00:00",
+      "d": "04/12",
+      "s": "dry",
+      "t": "China’s limestone export boom opens new trade for panamaxes",
+      "x": "China’s emergence as a major limestone exporter is creating new employment opportunities for panamaxes and kamsarmaxes as the war in the Middle East redraws the map of another dry bulk trade. China loaded 7.11m tonnes...",
+      "su": "Splash247",
+      "url": "https://splash247.com/chinas-limestone-export-boom-opens-new-trade-for-panamaxes/"
     },
     {
       "published": "2026-12-03T19:14:10+00:00",
@@ -81,33 +108,6 @@
       "x": "Spanish maritime authorities are mobilizing more than 150 personnel and 15 vessels for a complex operation Friday to bring the capsized product tanker Med Emre into the port of Cartagena, where salvage...",
       "su": "gCaptain",
       "url": "https://gcaptain.com/spain-prepares-major-salvage-operation-to-bring-capsized-diesel-tanker-into-port/"
-    },
-    {
-      "published": "2026-12-03T16:52:08+00:00",
-      "d": "03/12",
-      "s": "crude",
-      "t": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
-      "x": "Gulf oil exports stood at above 80% of pre-war levels in November, down slightly from October, during a second consecutive month of intense attacks on commercial shipping around the Strait of Hormuz, preliminary...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/"
-    },
-    {
-      "published": "2026-12-03T15:36:15+00:00",
-      "d": "03/12",
-      "s": "crude",
-      "t": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
-      "x": "Attacks on commercial shipping in and around the Strait of Hormuz have intensified sharply over the past two months, with the International Maritime Organization (IMO) confirming 151 vessel-related incidents since...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/"
-    },
-    {
-      "published": "2026-12-03T12:00:00+00:00",
-      "d": "03/12",
-      "s": "macro",
-      "t": "UK set to delay Rosebank oilfield decision into 2027",
-      "x": "The UK government is expected to postpone a decision on the Rosebank offshore oil development until at least January 2027, prolonging regulatory uncertainty over one of the country’s largest undeveloped oilfields. The...",
-      "su": "Splash247",
-      "url": "https://splash247.com/uk-set-to-delay-rosebank-oilfield-decision-into-2027/"
     }
   ]
 }
