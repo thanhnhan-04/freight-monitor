@@ -1,32 +1,104 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "published": "2026-12-09T09:10:21+00:00",
+      "published": "2026-12-10T11:00:59+00:00",
+      "d": "10/12",
+      "s": "lpg",
+      "t": "BIMCO supports IMO guidance on managing ammonia effluent on board and ashore",
+      "x": "BIMCO has joined Singapore, South Africa and the Republic of Korea in proposing how IMO should develop guidelines for managing ammonia effluent from ammonia-fuelled ships. The proposal suggests each option being...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/bimco-supports-imo-guidance-on-managing-ammonia-effluent-on-board-and-ashore/"
+    },
+    {
+      "published": "2026-12-10T11:00:57+00:00",
+      "d": "10/12",
+      "s": "lpg",
+      "t": "India eases state refiners’ chartering of Chinese, Hong Kong ships amid Middle East war",
+      "x": "India has relaxed rules for state-run oil companies Indian Oil Corp. Ltd., Bharat Petroleum Corp. Ltd. and Hindustan Petroleum Corp. Ltd. to charter Chinese- and Hong Kong-flagged, owned or operated vessels to transport...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/india-eases-state-refiners-chartering-of-chinese-hong-kong-ships-amid-middle-east-war/"
+    },
+    {
+      "published": "2026-12-10T11:00:55+00:00",
+      "d": "10/12",
+      "s": "crude",
+      "t": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+      "x": "Six vessels in nine days have been struck by unknown projectiles while at anchor or in ship-to-ship transfer zones off the UAE’s east coast, five of them between December 4 and 6. This appears to be a new campaign by...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/"
+    },
+    {
+      "published": "2026-12-10T11:00:53+00:00",
+      "d": "10/12",
+      "s": "crude",
+      "t": "New mapping finds LNG tankers would cross BC’s North Coast more than 1,200 times a year, inside oil tanker moratorium...",
+      "x": "Planned Liquefied Natural Gas (LNG) exports from BC’s North Coast would bring over 1,200 tanker transits a year, at peak, more than three large tankers a day, according to a new report from Maritime Beyond Methane...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/new-mapping-finds-lng-tankers-would-cross-bcs-north-coast-more-than-1200-times-a-year-inside-oil-tanker-moratorium-zone/"
+    },
+    {
+      "published": "2026-12-10T11:00:41+00:00",
+      "d": "10/12",
+      "s": "macro",
+      "t": "Italian importers face high shipping costs into 2027 even as more ships arrive, Sogese says",
+      "x": "Importers shipping to Italy are paying a widening premium for Mediterranean freight on a trade where arrivals continue to run behind schedule, according to Sogese’s December 2026 Europe Container Market Update. Sogese...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/italian-importers-face-high-shipping-costs-into-2027-even-as-more-ships-arrive-sogese-says/"
+    },
+    {
+      "published": "2026-12-10T11:00:37+00:00",
+      "d": "10/12",
+      "s": "macro",
+      "t": "Thyssenkrupp sees improved steel outlook, but calls for further policy support",
+      "x": "German industrial group Thyssenkrupp AG sees an improving outlook for its steel business, supported by stronger European Union measures against low-priced imports, but warned that further action on energy costs...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/thyssenkrupp-sees-improved-steel-outlook-but-calls-for-further-policy-support/"
+    },
+    {
+      "published": "2026-12-10T10:30:00+00:00",
+      "d": "10/12",
+      "s": "product",
+      "t": "Ernst Russ locks in financing for Chinese tanker newbuilds",
+      "x": "German shipowner Ernst Russ has secured 10-year financing from DekaBank for four chemical and product tanker newbuildings in China, underpinning its expansion beyond the containership sector. The Hamburg-based owner...",
+      "su": "Splash247",
+      "url": "https://splash247.com/ernst-russ-locks-in-financing-for-chinese-tanker-newbuilds/"
+    },
+    {
+      "published": "2026-12-10T09:45:00+00:00",
+      "d": "10/12",
+      "s": "product",
+      "t": "d’Amico fixes tanker pair on bumper rates",
+      "x": "Italian product tanker owner d’Amico International Shipping (DIS) has capitalised on the strong freight market to secure fresh period employment for two MR2 tankers. The Milan-listed owner said its Irish operating arm...",
+      "su": "Splash247",
+      "url": "https://splash247.com/damico-fixes-tanker-pair-on-bumper-rates/"
+    },
+    {
+      "published": "2026-12-09T19:36:23+00:00",
       "d": "09/12",
       "s": "macro",
-      "t": "The cold economics of the reefer transition",
-      "x": "The shift to greener refrigerants leaves shipping lines and container leasing companies facing difficult decisions over the remaining commercial life of more than a million reefers.Alex Byelyavtsev reports. A...",
-      "su": "Splash247",
-      "url": "https://splash247.com/the-cold-economics-of-the-reefer-transition/"
+      "t": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
+      "x": "U.S.-based terminal operator SSA Marine has surpassed 3 million twenty-foot equivalent units (TEUs) in annual container throughput at its Manzanillo International Terminal (MIT) in Colón, Panama, setting a new record...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/"
     },
     {
-      "published": "2026-12-09T08:29:45+00:00",
+      "published": "2026-12-09T16:10:42+00:00",
       "d": "09/12",
-      "s": "crude",
-      "t": "Hormuz crisis forces India to turn to Chinese tankers",
-      "x": "The scramble for tankers willing to trade in the Persian Gulf has prompted India to temporarily dismantle restrictions on chartering Chinese vessels imposed more than six years ago, while Washington has unveiled fresh...",
-      "su": "Splash247",
-      "url": "https://splash247.com/hormuz-crisis-forces-india-to-turn-to-chinese-tankers/"
+      "s": "macro",
+      "t": "U.S. Container Imports Smash Record as Fresh Tariff Threat Extends Peak Shipping Season",
+      "x": "U.S. container imports surged to an all-time monthly high in October and are expected to remain unusually strong into early 2027 as retailers race to bring in merchandise ahead of...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/u-s-container-imports-smash-record-as-fresh-tariff-threat-extends-peak-shipping-season/"
     },
     {
-      "published": "2026-12-09T08:15:51+00:00",
+      "published": "2026-12-09T16:05:05+00:00",
       "d": "09/12",
       "s": "crude",
-      "t": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
-      "x": "New York-listed tanker owner DHT Holdings has struck a blockbuster deal for 10 VLCC newbuilding resales from Idan Ofer’s Eastern Pacific Shipping (EPS), bringing the Singapore-based shipping heavyweight on board as a...",
-      "su": "Splash247",
-      "url": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/"
+      "t": "CENTCOM Says 4,500 Ships Have Transited Hormuz Under U.S. Military Protection",
+      "x": "U.S. Central Command (CENTCOM) says approximately 4,500 commercial vessels have transited the Strait of Hormuz under American military protection in recent months, including tankers transporting more than two billion...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/"
     },
     {
       "published": "2026-12-08T23:07:07+00:00",
@@ -36,78 +108,6 @@
       "x": "Global commodities trading giant Trafigura reported record annual earnings on Tuesday, as the war with Iran and unprecedented disruption to global energy supply chains drove demand for its trading, shipping...",
       "su": "gCaptain",
       "url": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/"
-    },
-    {
-      "published": "2026-12-08T23:02:28+00:00",
-      "d": "08/12",
-      "s": "crude",
-      "t": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
-      "x": "Crude oil tanker owner DHT Holdings (NYSE: DHT) announced Tuesday a major fleet expansion involving the acquisition of 10 very large crude carrier (VLCC) newbuildings from an affiliate of Singapore-based...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/"
-    },
-    {
-      "published": "2026-12-08T22:00:59+00:00",
-      "d": "08/12",
-      "s": "dry",
-      "t": "Baltic Dry Index Rises to Over 2-Month High",
-      "x": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, rose 1.2% to 3,336 points on Tuesday, its highest level since September 25, following a slight decline...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-rises-to-over-2-month-high/"
-    },
-    {
-      "published": "2026-12-08T22:00:59+00:00",
-      "d": "08/12",
-      "s": "dry",
-      "t": "Strong Newbuilding Activity at 2026 Year-end",
-      "x": "Newbuilding activity kept going from strength to strength over the past week. In its latest weekly report, shipbroker Banchero Costa said that “newbuilding activity this week was particularly strong, with a substantial...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/strong-newbuilding-activity-at-2026-year-end/"
-    },
-    {
-      "published": "2026-12-08T22:00:57+00:00",
-      "d": "08/12",
-      "s": "product",
-      "t": "Clean tanker rates caught between restocking and fleet growth",
-      "x": "Clean product tanker freight markets are entering 2027 with an important demand boost from inventory restocking, but the balance is likely to become more challenging as additional vessels enter service and current...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/clean-tanker-rates-caught-between-restocking-and-fleet-growth/"
-    },
-    {
-      "published": "2026-12-08T22:00:54+00:00",
-      "d": "08/12",
-      "s": "dry",
-      "t": "Banchero Costa Weekly Market Report, Week 49 2026",
-      "x": "Limestone is one of the smaller commodiÇ es in the dry bulk seaborne market, accounÇ ngfor just 1.2 percent of all seaborne dry bulk Source: banchero costa & c s.p.a",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/banchero-costa-weekly-market-report-week-49-2026/"
-    },
-    {
-      "published": "2026-12-08T22:00:45+00:00",
-      "d": "08/12",
-      "s": "dry",
-      "t": "Capital Maritime Finance Corp. Announces The Acquisition Of Three Containership Newbuildings Each With Ten-Year Time...",
-      "x": "Capital Maritime Finance Corp., an international shipping company, yesterday announced that it has agreed to acquire three containership newbuildings for an aggregate purchase price of $277.0 million. The vessels are...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/capital-maritime-finance-corp-announces-the-acquisition-of-three-containership-newbuildings-each-with-ten-year-time-charters/"
-    },
-    {
-      "published": "2026-12-08T22:00:41+00:00",
-      "d": "08/12",
-      "s": "dry",
-      "t": "Diana Shipping Inc. Announces Direct Continuation of Time Charter Contract for m/v DSI Aquarius With Bunge",
-      "x": "Diana Shipping Inc., a global shipping company specializing in the ownership and bareboat charter-in of dry bulk vessels, announced that, through a separate wholly-owned subsidiary, it has extended the time charter...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-direct-continuation-of-time-charter-contract-for-m-v-dsi-aquarius-with-bunge/"
-    },
-    {
-      "published": "2026-12-08T20:43:42+00:00",
-      "d": "08/12",
-      "s": "macro",
-      "t": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
-      "x": "Singapore, the world’s largest marine refueling hub, is exploring the use of U.S.-produced ethanol as a marine fuel, potentially opening a significant new market for American agricultural exports. The Maritime...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/singapore-eyes-u-s-ethanol-as-next-alternative-marine-fuel/"
     }
   ]
 }

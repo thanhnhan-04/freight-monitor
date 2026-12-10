@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-09T09:11:12Z",
+  "updated": "2026-12-10T12:37:48Z",
   "series": [
     {
       "key": "rwtc",
       "name": "Dầu thô WTI (giao ngay)",
       "unit": "$/bbl",
-      "value": 86.72,
-      "date": "2026-12-01",
-      "chg": 3.95,
-      "chgPct": 4.77
+      "value": 84.21,
+      "date": "2026-12-08",
+      "chg": 0.63,
+      "chgPct": 0.75
     },
     {
       "key": "rbrte",
       "name": "Dầu Brent (giao ngay)",
       "unit": "$/bbl",
-      "value": 98.28,
-      "date": "2026-12-01",
-      "chg": -0.85,
-      "chgPct": -0.86
+      "value": 101.36,
+      "date": "2026-12-08",
+      "chg": 6.17,
+      "chgPct": 6.48
     },
     {
       "key": "wcestus1",
       "name": "Tồn kho dầu thô Mỹ",
       "unit": "nghìn bbl",
-      "value": 422194.0,
-      "date": "2026-11-27",
-      "chg": 3288.0,
-      "chgPct": 0.78
+      "value": 424555.0,
+      "date": "2026-12-04",
+      "chg": 2361.0,
+      "chgPct": 0.56
     },
     {
       "key": "wgtstus1",
       "name": "Tồn kho xăng Mỹ",
       "unit": "nghìn bbl",
-      "value": 218820.0,
-      "date": "2026-11-27",
-      "chg": 1138.0,
-      "chgPct": 0.52
+      "value": 223235.0,
+      "date": "2026-12-04",
+      "chg": 4415.0,
+      "chgPct": 2.02
     },
     {
       "key": "wdistus1",
       "name": "Tồn kho diesel/distillate Mỹ",
       "unit": "nghìn bbl",
-      "value": 106809.0,
-      "date": "2026-11-27",
-      "chg": 1193.0,
-      "chgPct": 1.13
+      "value": 112703.0,
+      "date": "2026-12-04",
+      "chg": 5894.0,
+      "chgPct": 5.52
     },
     {
       "key": "wprstus1",
       "name": "Tồn kho propane Mỹ",
       "unit": "nghìn bbl",
-      "value": 101593.0,
-      "date": "2026-11-27",
-      "chg": -1598.0,
-      "chgPct": -1.55
+      "value": 100439.0,
+      "date": "2026-12-04",
+      "chg": -1154.0,
+      "chgPct": -1.14
     },
     {
       "key": "wcrexus2",
       "name": "Xuất khẩu dầu thô Mỹ",
       "unit": "nghìn bbl/ngày",
-      "value": 3722.0,
-      "date": "2026-11-27",
-      "chg": 453.0,
-      "chgPct": 13.86
+      "value": 3538.0,
+      "date": "2026-12-04",
+      "chg": -184.0,
+      "chgPct": -4.94
     }
   ]
 }
