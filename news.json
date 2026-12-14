@@ -1,113 +1,95 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "items": [
     {
-      "published": "2026-12-11T13:00:14+00:00",
-      "d": "11/12",
-      "s": "dry",
-      "t": "Baltic Dry Index falls to 3247 down 26 points",
-      "x": "Today, Friday, December 11 2026, the Baltic Dry Index decreased by 26 points, reaching 3247 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3247-down-26-points/"
-    },
-    {
-      "published": "2026-12-11T11:00:59+00:00",
-      "d": "11/12",
-      "s": "lpg",
-      "t": "Dorian LPG Ltd. Announces Forward Chartering Estimates for Quarter Ending December 31, 2026",
-      "x": "Dorian LPG Ltd., a leading owner and operator of modern and ECO very large gas carriers (“VLGCs”), reports the following estimates for its fleet for the quarter ending December 31, 2026, based on the close of business...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/dorian-lpg-ltd-announces-forward-chartering-estimates-for-quarter-ending-december-31-2026/"
-    },
-    {
-      "published": "2026-12-11T11:00:57+00:00",
-      "d": "11/12",
+      "published": "2026-12-14T11:00:59+00:00",
+      "d": "14/12",
       "s": "macro",
-      "t": "Countering Houthi Illicit Networks",
-      "x": "Increased leverage over the Bab el-Mandeb Strait and partnership with al-Shabaab will likely strengthen Houthi illicit networks. Summary In 2026, the Houthis significantly expanded their leverage over Red Sea shipping...",
+      "t": "LNG Shipping Market Remained Subdued Last Week",
+      "x": "The LNG market remained subdued this week, with limited additional requirements and ample available tonnage continuing to weigh on freight rates. The Atlantic remained particularly weak, with the East-West arbitrage...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/countering-houthi-illicit-networks/"
+      "url": "https://www.hellenicshippingnews.com/lng-shipping-market-remained-subdued-last-week/"
     },
     {
-      "published": "2026-12-11T11:00:55+00:00",
-      "d": "11/12",
-      "s": "lpg",
-      "t": "A UK-Sanctioned Russian LNG Carrier Changes Crew in Norwegian Arctic Waters",
-      "x": "UK-sanctioned liquefied natural gas carrier MELICERTES (IMO 9958303) undertook a crew change in Norwegian Arctic waters on December 1, about 6km north of the port of Vardø, at a time when Europe is winding down...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/a-uk-sanctioned-russian-lng-carrier-changes-crew-in-norwegian-arctic-waters/"
-    },
-    {
-      "published": "2026-12-11T11:00:41+00:00",
-      "d": "11/12",
-      "s": "crude",
-      "t": "Bidding Announcement of 4075t Oil Tanker “ZJ2026-0271”",
-      "x": "Entrusted by the transferor (the Sellers), we have scheduled to hold a public bidding online (www.shipbid.net) from 10:00 to 10:30 (Beijing Time) on January 12th, 2027. 1. Bidding Object: MV”ZJ2026-0271″, Oil Tanker...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/bidding-announcement-of-4075t-oil-tanker-zj2026-0271/"
-    },
-    {
-      "published": "2026-12-11T11:00:39+00:00",
-      "d": "11/12",
+      "published": "2026-12-14T11:00:57+00:00",
+      "d": "14/12",
       "s": "macro",
-      "t": "Panama Canal Announces Prequalified Companies for the Corozal and Telfers Port Terminals",
-      "x": "As part of its commitment to transparency with the country and the maritime industry, the Panama Canal reports on the progress of three of its strategic projects. Corozal and Telfers Terminals The prequalification for...",
+      "t": "Scheduled Red Sea capacity is at nearly three quarters of pre-crisis levels, but don’t bank on the relief yet",
+      "x": "Capacity is returning to the Suez Canal faster than most of us would have presumed in early 2026, particularly with the onset of a major geopolitical conflict in the Middle East. Scheduled weekly capacity in the Red Sea...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/panama-canal-announces-prequalified-companies-for-the-corozal-and-telfers-port-terminals/"
+      "url": "https://www.hellenicshippingnews.com/scheduled-red-sea-capacity-is-at-nearly-three-quarters-of-pre-crisis-levels-but-dont-bank-on-the-relief-yet/"
     },
     {
-      "published": "2026-12-11T10:03:51+00:00",
-      "d": "11/12",
+      "published": "2026-12-14T11:00:51+00:00",
+      "d": "14/12",
+      "s": "macro",
+      "t": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
+      "x": "Two merchant ships sailing to Russian Black Sea ports were struck by drones on December 6 and 7 in attacks attributed to Ukraine. Both were sailing with their AIS switched off and a non-Russian port destination...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
+    },
+    {
+      "published": "2026-12-14T11:00:49+00:00",
+      "d": "14/12",
+      "s": "macro",
+      "t": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+      "x": "Russia claimed on Sunday that it had struck three cargo ships near Ukraine’s Black Sea port of Odesa, escalating risks to regional trade as its territorial gains slow. Russia’s Defence Ministry claimed the vessels were...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/"
+    },
+    {
+      "published": "2026-12-14T11:00:41+00:00",
+      "d": "14/12",
       "s": "dry",
-      "t": "Taiwan’s CMT doubles down on newcastlemaxes",
-      "x": "Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate...",
+      "t": "Chinese Iron ore imports rose 3.92% MoM in November; December imports are expected to edge up slightly – Shanghai...",
+      "x": "According to the latest data from the General Administration of Customs, China imported 109.8 million mt of iron ore and concentrates in November, up 3.92% MoM. Cumulative imports of iron ore and concentrates from...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/chinese-iron-ore-imports-rose-3-92-mom-in-november-december-imports-are-expected-to-edge-up-slightly-shanghai-metals-market/"
+    },
+    {
+      "published": "2026-12-14T09:20:00+00:00",
+      "d": "14/12",
+      "s": "dry",
+      "t": "Greek bulker owner Icon Energy dips into tankers",
+      "x": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The...",
       "su": "Splash247",
-      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/"
+      "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers/"
     },
     {
-      "published": "2026-12-11T10:02:13+00:00",
-      "d": "11/12",
-      "s": "macro",
-      "t": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
-      "x": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
+      "published": "2026-12-13T16:07:20+00:00",
+      "d": "13/12",
+      "s": "crude",
+      "t": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
+      "x": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says/"
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
     },
     {
-      "published": "2026-12-11T09:16:32+00:00",
-      "d": "11/12",
-      "s": "macro",
-      "t": "Splash Ports latest: Europe prepares for military mobilisation",
-      "x": "Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by...",
-      "su": "Splash247",
-      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/"
-    },
-    {
-      "published": "2026-12-11T07:12:05+00:00",
-      "d": "11/12",
-      "s": "crude",
-      "t": "Splash Wrap: Who carries the risk?",
-      "x": "Washington’s message to shipowners attending a maritime security forum in London this week was an extraordinary one: take more risks in the Strait of Hormuz or sell your ships to someone who will. The appeal came as...",
-      "su": "Splash247",
-      "url": "https://splash247.com/splash-wrap-who-carries-the-risk/"
-    },
-    {
-      "published": "2026-12-11T07:00:11+00:00",
-      "d": "11/12",
-      "s": "crude",
-      "t": "Iran threatens two-year Hormuz ban for ships calling at Israel",
-      "x": "Iran has opened a new front in its campaign to control shipping through the Strait of Hormuz, announcing that any vessel calling at an Israeli port from January 1 will be barred from transiting the strategic waterway...",
-      "su": "Splash247",
-      "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/"
-    },
-    {
-      "published": "2026-12-11T06:33:59+00:00",
-      "d": "11/12",
+      "published": "2026-12-13T01:58:03+00:00",
+      "d": "13/12",
       "s": "dry",
-      "t": "South Africa’s smelter crisis fuels record chrome ore trades",
-      "x": "South Africa’s struggling ferrochrome industry is proving a boon for dry bulk shipping, with chrome ore exports hitting record levels and kamsarmaxes and ultramaxes emerging as the chief beneficiaries. Combined...",
-      "su": "Splash247",
-      "url": "https://splash247.com/south-africas-smelter-crisis-fuels-record-chrome-ore-trades/"
+      "t": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+      "x": "BUCHAREST, Dec 10 (Reuters) – Romania’s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union’s largest grain-exporting facilities...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/"
+    },
+    {
+      "published": "2026-12-13T01:32:28+00:00",
+      "d": "13/12",
+      "s": "crude",
+      "t": "US Wants More Oil Tankers Through Strait Of Hormuz",
+      "x": "By Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) –US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/"
+    },
+    {
+      "published": "2026-12-11T19:21:07+00:00",
+      "d": "11/12",
+      "s": "crude",
+      "t": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+      "x": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/"
     }
   ]
 }
