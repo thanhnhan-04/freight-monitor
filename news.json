@@ -1,95 +1,113 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
-      "published": "2026-12-14T11:00:59+00:00",
-      "d": "14/12",
-      "s": "macro",
-      "t": "LNG Shipping Market Remained Subdued Last Week",
-      "x": "The LNG market remained subdued this week, with limited additional requirements and ample available tonnage continuing to weigh on freight rates. The Atlantic remained particularly weak, with the East-West arbitrage...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/lng-shipping-market-remained-subdued-last-week/"
+      "published": "2026-12-15T16:16:33+00:00",
+      "d": "15/12",
+      "s": "crude",
+      "t": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
+      "x": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/"
     },
     {
-      "published": "2026-12-14T11:00:57+00:00",
-      "d": "14/12",
-      "s": "macro",
-      "t": "Scheduled Red Sea capacity is at nearly three quarters of pre-crisis levels, but don’t bank on the relief yet",
-      "x": "Capacity is returning to the Suez Canal faster than most of us would have presumed in early 2026, particularly with the onset of a major geopolitical conflict in the Middle East. Scheduled weekly capacity in the Red Sea...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/scheduled-red-sea-capacity-is-at-nearly-three-quarters-of-pre-crisis-levels-but-dont-bank-on-the-relief-yet/"
-    },
-    {
-      "published": "2026-12-14T11:00:51+00:00",
-      "d": "14/12",
-      "s": "macro",
-      "t": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
-      "x": "Two merchant ships sailing to Russian Black Sea ports were struck by drones on December 6 and 7 in attacks attributed to Ukraine. Both were sailing with their AIS switched off and a non-Russian port destination...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
-    },
-    {
-      "published": "2026-12-14T11:00:49+00:00",
-      "d": "14/12",
-      "s": "macro",
-      "t": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
-      "x": "Russia claimed on Sunday that it had struck three cargo ships near Ukraine’s Black Sea port of Odesa, escalating risks to regional trade as its territorial gains slow. Russia’s Defence Ministry claimed the vessels were...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/"
-    },
-    {
-      "published": "2026-12-14T11:00:41+00:00",
-      "d": "14/12",
+      "published": "2026-12-15T15:59:54+00:00",
+      "d": "15/12",
       "s": "dry",
-      "t": "Chinese Iron ore imports rose 3.92% MoM in November; December imports are expected to edge up slightly – Shanghai...",
-      "x": "According to the latest data from the General Administration of Customs, China imported 109.8 million mt of iron ore and concentrates in November, up 3.92% MoM. Cumulative imports of iron ore and concentrates from...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/chinese-iron-ore-imports-rose-3-92-mom-in-november-december-imports-are-expected-to-edge-up-slightly-shanghai-metals-market/"
+      "t": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
+      "x": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/"
     },
     {
-      "published": "2026-12-14T09:20:00+00:00",
-      "d": "14/12",
+      "published": "2026-12-15T11:00:59+00:00",
+      "d": "15/12",
+      "s": "crude",
+      "t": "Middle East Conflict Weekly Update: >100 VLCCs Shuttling Middle Eastern Crude",
+      "x": "Clarksons Research, the data and analytics arm of the Clarksons Group, continue to track and monitor shipping activity and markets impacted by the Middle East conflict. In addition to a range of daily data points...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/middle-east-conflict-weekly-update-100-vlccs-shuttling-middle-eastern-crude/"
+    },
+    {
+      "published": "2026-12-15T11:00:57+00:00",
+      "d": "15/12",
+      "s": "macro",
+      "t": "Cyberattacks on Maritime Infrastructure and the Potential for Cascading Effects",
+      "x": "Amid the growing broader concern of cybersecurity threats is a notable rise in maritime cyberattacks. The Financial Times recently reported that hackers are mounting thousands of attempted attacks a day on US ports and...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/cyberattacks-on-maritime-infrastructure-and-the-potential-for-cascading-effects/"
+    },
+    {
+      "published": "2026-12-15T11:00:37+00:00",
+      "d": "15/12",
       "s": "dry",
-      "t": "Greek bulker owner Icon Energy dips into tankers",
-      "x": "Nasdaq-listed Greek dry bulk owner Icon Energy is extending its reach into another shipping sector, taking a minority stake in an MR product tanker following two investments in container shipping earlier this year. The...",
+      "t": "Indonesian supply, Asian demand set to shape thermal coal market",
+      "x": "Indonesian supply and increasingly price-sensitive demand from China and India are expected to influence Asia’s seaborne thermal coal prices in 2027, with the region’s two largest consumers relying more on domestic...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/indonesian-supply-asian-demand-set-to-shape-thermal-coal-market/"
+    },
+    {
+      "published": "2026-12-15T11:00:33+00:00",
+      "d": "15/12",
+      "s": "macro",
+      "t": "Europe’s copper recycling boom faces scrap bottleneck",
+      "x": "European copper producers are expanding recycling capacity to offset high energy costs and meet growing demand from the energy transition, but industry executives warn that scrap shortages and copper imports could...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/europes-copper-recycling-boom-faces-scrap-bottleneck/"
+    },
+    {
+      "published": "2026-12-15T11:00:29+00:00",
+      "d": "15/12",
+      "s": "crude",
+      "t": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
+      "x": "Oil prices hovered near four-month lows on Tuesday, as investors weighed persistent concerns over a global supply glut against continued attacks on tankers and energy infrastructure in the Middle East. As of 05:29 ET...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/"
+    },
+    {
+      "published": "2026-12-15T11:00:23+00:00",
+      "d": "15/12",
+      "s": "crude",
+      "t": "Saudi crude oil production drops in November, OPEC report says",
+      "x": "Saudi Arabia’s crude oil output in November dipped compared to the prior month, as the major exporter grappled with disruptions to supply flows out of the Middle East. The country told the OPEC producer group that it...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/saudi-crude-oil-production-drops-in-november-opec-report-says/"
+    },
+    {
+      "published": "2026-12-15T10:32:29+00:00",
+      "d": "15/12",
+      "s": "product",
+      "t": "Centrofin steps up tanker expansion with LR1 sextet",
+      "x": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m...",
       "su": "Splash247",
-      "url": "https://splash247.com/greek-bulker-owner-icon-energy-dips-into-tankers/"
+      "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/"
     },
     {
-      "published": "2026-12-13T16:07:20+00:00",
-      "d": "13/12",
-      "s": "crude",
-      "t": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
-      "x": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
-    },
-    {
-      "published": "2026-12-13T01:58:03+00:00",
-      "d": "13/12",
+      "published": "2026-12-15T10:12:40+00:00",
+      "d": "15/12",
       "s": "dry",
-      "t": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
-      "x": "BUCHAREST, Dec 10 (Reuters) – Romania’s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union’s largest grain-exporting facilities...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/"
+      "t": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
+      "x": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier. The Greek...",
+      "su": "Splash247",
+      "url": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair/"
     },
     {
-      "published": "2026-12-13T01:32:28+00:00",
-      "d": "13/12",
-      "s": "crude",
-      "t": "US Wants More Oil Tankers Through Strait Of Hormuz",
-      "x": "By Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) –US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/"
+      "published": "2026-12-15T09:30:00+00:00",
+      "d": "15/12",
+      "s": "macro",
+      "t": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
+      "x": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes...",
+      "su": "Splash247",
+      "url": "https://splash247.com/deepocean-secures-charter-for-diving-support-vessel-in-asia-pacific/"
     },
     {
-      "published": "2026-12-11T19:21:07+00:00",
-      "d": "11/12",
-      "s": "crude",
-      "t": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-      "x": "Oil tankers resumed loading crude at Egypt’s Sidi Kerir oil terminal on the Mediterranean, a key port for shipments of Saudi crude to Europe and the Americas that’s been idle since the end of November.",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/"
+      "published": "2026-12-15T09:27:45+00:00",
+      "d": "15/12",
+      "s": "lpg",
+      "t": "Fifty shades of ammonia",
+      "x": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports. On an ammonia carrier the...",
+      "su": "Splash247",
+      "url": "https://splash247.com/fifty-shades-of-ammonia/"
     }
   ]
 }
