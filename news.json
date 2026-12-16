@@ -1,113 +1,113 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "published": "2026-12-15T16:16:33+00:00",
-      "d": "15/12",
-      "s": "crude",
-      "t": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
-      "x": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/"
+      "published": "2026-12-16T09:32:40+00:00",
+      "d": "16/12",
+      "s": "lpg",
+      "t": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
+      "x": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today...",
+      "su": "Splash247",
+      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea/"
     },
     {
-      "published": "2026-12-15T15:59:54+00:00",
+      "published": "2026-12-16T08:40:08+00:00",
+      "d": "16/12",
+      "s": "crude",
+      "t": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
+      "x": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s...",
+      "su": "Splash247",
+      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/"
+    },
+    {
+      "published": "2026-12-16T08:30:17+00:00",
+      "d": "16/12",
+      "s": "macro",
+      "t": "Global box volumes tipped to top 200m teu this year for first time",
+      "x": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports...",
+      "su": "Splash247",
+      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time/"
+    },
+    {
+      "published": "2026-12-16T07:09:39+00:00",
+      "d": "16/12",
+      "s": "crude",
+      "t": "Shipping battered by fresh wave of Middle East attacks",
+      "x": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The...",
+      "su": "Splash247",
+      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks/"
+    },
+    {
+      "published": "2026-12-16T03:00:00+00:00",
+      "d": "16/12",
+      "s": "macro",
+      "t": "Women gain ground on pay but lose ground in the boardroom",
+      "x": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe. Daryna Rozum, a maritime...",
+      "su": "Splash247",
+      "url": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom/"
+    },
+    {
+      "published": "2026-12-15T22:00:59+00:00",
       "d": "15/12",
       "s": "dry",
-      "t": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
-      "x": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/"
-    },
-    {
-      "published": "2026-12-15T11:00:59+00:00",
-      "d": "15/12",
-      "s": "crude",
-      "t": "Middle East Conflict Weekly Update: >100 VLCCs Shuttling Middle Eastern Crude",
-      "x": "Clarksons Research, the data and analytics arm of the Clarksons Group, continue to track and monitor shipping activity and markets impacted by the Middle East conflict. In addition to a range of daily data points...",
+      "t": "Newbuilding Orders Gain Momentum Across Shipping Sectors Amid Active S&P Market",
+      "x": "Newbuilding orders expanded across major shipping segments, while secondhand sales remained active, reflecting sustained investment appetite and continued liquidity across dry bulk and tanker markets, alongside...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/middle-east-conflict-weekly-update-100-vlccs-shuttling-middle-eastern-crude/"
+      "url": "https://www.hellenicshippingnews.com/newbuilding-orders-gain-momentum-across-shipping-sectors-amid-active-sp-market/"
     },
     {
-      "published": "2026-12-15T11:00:57+00:00",
-      "d": "15/12",
-      "s": "macro",
-      "t": "Cyberattacks on Maritime Infrastructure and the Potential for Cascading Effects",
-      "x": "Amid the growing broader concern of cybersecurity threats is a notable rise in maritime cyberattacks. The Financial Times recently reported that hackers are mounting thousands of attempted attacks a day on US ports and...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/cyberattacks-on-maritime-infrastructure-and-the-potential-for-cascading-effects/"
-    },
-    {
-      "published": "2026-12-15T11:00:37+00:00",
+      "published": "2026-12-15T22:00:57+00:00",
       "d": "15/12",
       "s": "dry",
-      "t": "Indonesian supply, Asian demand set to shape thermal coal market",
-      "x": "Indonesian supply and increasingly price-sensitive demand from China and India are expected to influence Asia’s seaborne thermal coal prices in 2027, with the region’s two largest consumers relying more on domestic...",
+      "t": "2027 Shipping Outlook: AI infrastructure an emerging driver of dry bulk demand, says Seanergy CEO",
+      "x": "Stamatis Tsantanis, Chairman & CEO of Seanergy and CEO of United Maritime, shares his outlook on the Capesize market and the prospects for another strong year in 2027. The supply outlook for 2027 remains favorable...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/indonesian-supply-asian-demand-set-to-shape-thermal-coal-market/"
+      "url": "https://www.hellenicshippingnews.com/2027-shipping-outlook-ai-infrastructure-an-emerging-driver-of-dry-bulk-demand-says-seanergy-ceo/"
     },
     {
-      "published": "2026-12-15T11:00:33+00:00",
-      "d": "15/12",
-      "s": "macro",
-      "t": "Europe’s copper recycling boom faces scrap bottleneck",
-      "x": "European copper producers are expanding recycling capacity to offset high energy costs and meet growing demand from the energy transition, but industry executives warn that scrap shortages and copper imports could...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/europes-copper-recycling-boom-faces-scrap-bottleneck/"
-    },
-    {
-      "published": "2026-12-15T11:00:29+00:00",
+      "published": "2026-12-15T22:00:54+00:00",
       "d": "15/12",
       "s": "crude",
-      "t": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
-      "x": "Oil prices hovered near four-month lows on Tuesday, as investors weighed persistent concerns over a global supply glut against continued attacks on tankers and energy infrastructure in the Middle East. As of 05:29 ET...",
+      "t": "Banchero Costa Weekly Market Report, Week 50 2026",
+      "x": "Seaborne crude oil trade has contracted this year. In Jan-Nov 2026, global crude oil loadings declined by -6.4% y-o-y to 41.63 Source: banchero costa & c s.p.a",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/"
+      "url": "https://www.hellenicshippingnews.com/banchero-costa-weekly-market-report-week-50-2026/"
     },
     {
-      "published": "2026-12-15T11:00:23+00:00",
+      "published": "2026-12-15T22:00:50+00:00",
       "d": "15/12",
       "s": "crude",
-      "t": "Saudi crude oil production drops in November, OPEC report says",
-      "x": "Saudi Arabia’s crude oil output in November dipped compared to the prior month, as the major exporter grappled with disruptions to supply flows out of the Middle East. The country told the OPEC producer group that it...",
+      "t": "Intermodal Weekly Market Report Week 50 2026 Broker’s Insight",
+      "x": "Suezmaxes have become a central focus of the Greek-owned tanker investment. From the total of 463 tankers on order for Greek interests, Source: Intermodal",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/saudi-crude-oil-production-drops-in-november-opec-report-says/"
+      "url": "https://www.hellenicshippingnews.com/intermodal-weekly-market-report-week-50-2026-brokers-insight/"
     },
     {
-      "published": "2026-12-15T10:32:29+00:00",
-      "d": "15/12",
-      "s": "product",
-      "t": "Centrofin steps up tanker expansion with LR1 sextet",
-      "x": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m...",
-      "su": "Splash247",
-      "url": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/"
-    },
-    {
-      "published": "2026-12-15T10:12:40+00:00",
-      "d": "15/12",
-      "s": "dry",
-      "t": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
-      "x": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier. The Greek...",
-      "su": "Splash247",
-      "url": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair/"
-    },
-    {
-      "published": "2026-12-15T09:30:00+00:00",
-      "d": "15/12",
-      "s": "macro",
-      "t": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
-      "x": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet. The agreement, which includes...",
-      "su": "Splash247",
-      "url": "https://splash247.com/deepocean-secures-charter-for-diving-support-vessel-in-asia-pacific/"
-    },
-    {
-      "published": "2026-12-15T09:27:45+00:00",
+      "published": "2026-12-15T22:00:49+00:00",
       "d": "15/12",
       "s": "lpg",
-      "t": "Fifty shades of ammonia",
-      "x": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports. On an ammonia carrier the...",
-      "su": "Splash247",
-      "url": "https://splash247.com/fifty-shades-of-ammonia/"
+      "t": "Trelleborg Safety Link technology supports world-first commercial green ammonia bunkering",
+      "x": "Trelleborg Marine and Infrastructure, a global leader in critical solutions for maritime, port and built infrastructure, supplied its Universal Safety Link (USL) for both vessels involved in what has been reported as...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/trelleborg-safety-link-technology-supports-world-first-commercial-green-ammonia-bunkering-2/"
+    },
+    {
+      "published": "2026-12-15T22:00:47+00:00",
+      "d": "15/12",
+      "s": "dry",
+      "t": "Klaveness Combination Carriers ASA – Acquisition of vessels, contemplated private placement and Q4 2026 TCE guidance...",
+      "x": "Subsidiaries of Klaveness Combination Carriers ASA (“Company”, ticker code “KCC”) are in advanced negotiations to acquire two modern combination carriers. The targeted transaction would include two contracts of...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/klaveness-combination-carriers-asa-acquisition-of-vessels-contemplated-private-placement-and-q4-2026-tce-guidance-update/"
+    },
+    {
+      "published": "2026-12-15T17:03:09+00:00",
+      "d": "15/12",
+      "s": "crude",
+      "t": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+      "x": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/"
     }
   ]
 }
