@@ -1,113 +1,80 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "published": "2026-12-16T09:32:40+00:00",
-      "d": "16/12",
-      "s": "lpg",
-      "t": "Splash Crew latest: The men who survived this burning tanker only to be robbed at sea",
-      "x": "Seafarers who escaped a burning LPG carrier in the Strait of Hormuz were subsequently robbed of their possessions, including identity documents, in an extraordinary account of survival featured on Splash Crew today...",
-      "su": "Splash247",
-      "url": "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea/"
-    },
-    {
-      "published": "2026-12-16T08:40:08+00:00",
+      "published": "2026-12-16T22:00:58+00:00",
       "d": "16/12",
       "s": "crude",
-      "t": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
-      "x": "The Baltic Exchange has won a landmark legal battle with Swiss commodities trading giant Mercuria over its continued publication of a key VLCC freight benchmark following the outbreak of war in the Middle East. London’s...",
-      "su": "Splash247",
-      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/"
+      "t": "Veson Nautical Releases 2026 End-of-Year Shipping Market Report as Hormuz Crisis Reshapes Tanker Sector",
+      "x": "Veson Nautical, a global leader in maritime data and freight management solutions, today released its 2026 End-of-Year Shipping Market Report, offering a comprehensive analysis of the maritime industry over the past 12...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/veson-nautical-releases-2026-end-of-year-shipping-market-report-as-hormuz-crisis-reshapes-tanker-sector/"
     },
     {
-      "published": "2026-12-16T08:30:17+00:00",
+      "published": "2026-12-16T22:00:57+00:00",
+      "d": "16/12",
+      "s": "dry",
+      "t": "Baltic Dry Index Falls for 5th Day",
+      "x": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, retreated for a fifth straight session on Wednesday, falling by 0.3% to its lowest since December 3 at...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-5th-day/"
+    },
+    {
+      "published": "2026-12-16T22:00:55+00:00",
       "d": "16/12",
       "s": "macro",
-      "t": "Global box volumes tipped to top 200m teu this year for first time",
-      "x": "Global container volumes are on course to surpass 200m teu for the first time this year, capping a decade of extraordinary growth, according to Alphaliner. The analyst, citing Container Trades Statistics (CTS), reports...",
-      "su": "Splash247",
-      "url": "https://splash247.com/global-box-volumes-tipped-to-top-200m-teu-this-year-for-first-time/"
+      "t": "Fitch Ratings Revises Global Seaport Outlook to Neutral on Resilient Volumes",
+      "x": "Fitch Ratings has revised its sector outlook on global seaports to ‘neutral’ from ‘deteriorating’, reflecting resilient traffic despite geopolitical disruption, trade policy uncertainty, shifting trading patterns and...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/fitch-ratings-revises-global-seaport-outlook-to-neutral-on-resilient-volumes/"
     },
     {
-      "published": "2026-12-16T07:09:39+00:00",
+      "published": "2026-12-16T22:00:53+00:00",
       "d": "16/12",
-      "s": "crude",
-      "t": "Shipping battered by fresh wave of Middle East attacks",
-      "x": "A tanker has been struck by drones off Iraq’s principal oil export hub as further attacks on merchant shipping in the Strait of Hormuz emerge and suspected pirates stage another boarding in the Gulf of Aden. The...",
-      "su": "Splash247",
-      "url": "https://splash247.com/shipping-battered-by-fresh-wave-of-middle-east-attacks/"
+      "s": "product",
+      "t": "When is burning more fuel the smart call? Uni-Tankers case study",
+      "x": "Uni-Tankers has expanded its use of Wayfinder from six vessels in 2025 to its entire fleet, strengthening voyage planning and operational decision-making. The next step is to integrate the technology further into daily...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/when-is-burning-more-fuel-the-smart-call-uni-tankers-case-study/"
     },
     {
-      "published": "2026-12-16T03:00:00+00:00",
+      "published": "2026-12-16T22:00:51+00:00",
+      "d": "16/12",
+      "s": "product",
+      "t": "FUJAIRAH DATA: Oil product stockpiles climb 26% in one week to nine-month high",
+      "x": "Oil product stockpiles at the UAE’s Fujairah climbed 26% in the week to Dec. 14, led by a 48% rise in middle distillates, including diesel and jet fuel, according to Fujairah Oil Industry Zone data published Dec. 16...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-climb-26-in-one-week-to-nine-month-high/"
+    },
+    {
+      "published": "2026-12-16T22:00:49+00:00",
       "d": "16/12",
       "s": "macro",
-      "t": "Women gain ground on pay but lose ground in the boardroom",
-      "x": "New gender pay gap research from Spinnaker reveals encouraging signs of progress on pay equity, yet women remain significantly underrepresented in maritime leadership roles across the globe. Daryna Rozum, a maritime...",
-      "su": "Splash247",
-      "url": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom/"
-    },
-    {
-      "published": "2026-12-15T22:00:59+00:00",
-      "d": "15/12",
-      "s": "dry",
-      "t": "Newbuilding Orders Gain Momentum Across Shipping Sectors Amid Active S&P Market",
-      "x": "Newbuilding orders expanded across major shipping segments, while secondhand sales remained active, reflecting sustained investment appetite and continued liquidity across dry bulk and tanker markets, alongside...",
+      "t": "ENGINE: Europe & Africa Bunker Fuel Availability Outlook",
+      "x": "Northwest Europe HSFO and VLSFO availability has tightened further in ARA ports, with lead times now longer than the 7-8 days advised last week. Loading delays at terminals have helped lengthen recommended lead times...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/newbuilding-orders-gain-momentum-across-shipping-sectors-amid-active-sp-market/"
+      "url": "https://www.hellenicshippingnews.com/engine-europe-africa-bunker-fuel-availability-outlook-212/"
     },
     {
-      "published": "2026-12-15T22:00:57+00:00",
-      "d": "15/12",
-      "s": "dry",
-      "t": "2027 Shipping Outlook: AI infrastructure an emerging driver of dry bulk demand, says Seanergy CEO",
-      "x": "Stamatis Tsantanis, Chairman & CEO of Seanergy and CEO of United Maritime, shares his outlook on the Capesize market and the prospects for another strong year in 2027. The supply outlook for 2027 remains favorable...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/2027-shipping-outlook-ai-infrastructure-an-emerging-driver-of-dry-bulk-demand-says-seanergy-ceo/"
-    },
-    {
-      "published": "2026-12-15T22:00:54+00:00",
-      "d": "15/12",
-      "s": "crude",
-      "t": "Banchero Costa Weekly Market Report, Week 50 2026",
-      "x": "Seaborne crude oil trade has contracted this year. In Jan-Nov 2026, global crude oil loadings declined by -6.4% y-o-y to 41.63 Source: banchero costa & c s.p.a",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/banchero-costa-weekly-market-report-week-50-2026/"
-    },
-    {
-      "published": "2026-12-15T22:00:50+00:00",
-      "d": "15/12",
-      "s": "crude",
-      "t": "Intermodal Weekly Market Report Week 50 2026 Broker’s Insight",
-      "x": "Suezmaxes have become a central focus of the Greek-owned tanker investment. From the total of 463 tankers on order for Greek interests, Source: Intermodal",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/intermodal-weekly-market-report-week-50-2026-brokers-insight/"
-    },
-    {
-      "published": "2026-12-15T22:00:49+00:00",
-      "d": "15/12",
-      "s": "lpg",
-      "t": "Trelleborg Safety Link technology supports world-first commercial green ammonia bunkering",
-      "x": "Trelleborg Marine and Infrastructure, a global leader in critical solutions for maritime, port and built infrastructure, supplied its Universal Safety Link (USL) for both vessels involved in what has been reported as...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/trelleborg-safety-link-technology-supports-world-first-commercial-green-ammonia-bunkering-2/"
-    },
-    {
-      "published": "2026-12-15T22:00:47+00:00",
-      "d": "15/12",
-      "s": "dry",
-      "t": "Klaveness Combination Carriers ASA – Acquisition of vessels, contemplated private placement and Q4 2026 TCE guidance...",
-      "x": "Subsidiaries of Klaveness Combination Carriers ASA (“Company”, ticker code “KCC”) are in advanced negotiations to acquire two modern combination carriers. The targeted transaction would include two contracts of...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/klaveness-combination-carriers-asa-acquisition-of-vessels-contemplated-private-placement-and-q4-2026-tce-guidance-update/"
-    },
-    {
-      "published": "2026-12-15T17:03:09+00:00",
-      "d": "15/12",
-      "s": "crude",
-      "t": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-      "x": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
+      "published": "2026-12-16T19:09:37+00:00",
+      "d": "16/12",
+      "s": "macro",
+      "t": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
+      "x": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/"
+      "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/"
+    },
+    {
+      "published": "2026-12-16T17:29:11+00:00",
+      "d": "16/12",
+      "s": "macro",
+      "t": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+      "x": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
     }
+  ],
+  "errors": [
+    "Splash247: mismatched tag: line 93, column 2"
   ]
 }
