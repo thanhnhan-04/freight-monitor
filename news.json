@@ -1,80 +1,113 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "published": "2026-12-16T22:00:58+00:00",
-      "d": "16/12",
+      "published": "2026-12-17T22:00:59+00:00",
+      "d": "17/12",
+      "s": "macro",
+      "t": "Tanker Fleet Expansion Accelerates as Ageing Tonnage Raises Renewal Challenges",
+      "x": "A rapidly expanding tanker orderbook is set to drive substantial fleet growth through 2029, but an ageing fleet, limited recycling and sanctioned tonnage complicate the supply outlook. In its latest weekly report...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/tanker-fleet-expansion-accelerates-as-ageing-tonnage-raises-renewal-challenges/"
+    },
+    {
+      "published": "2026-12-17T22:00:59+00:00",
+      "d": "17/12",
       "s": "crude",
-      "t": "Veson Nautical Releases 2026 End-of-Year Shipping Market Report as Hormuz Crisis Reshapes Tanker Sector",
-      "x": "Veson Nautical, a global leader in maritime data and freight management solutions, today released its 2026 End-of-Year Shipping Market Report, offering a comprehensive analysis of the maritime industry over the past 12...",
+      "t": "Mideast Gulf freight: A correction, not a collapse",
+      "x": "MEG-China VLCC freight fell to $22.31/bbl on Monday, down $6.50/bbl in the last week. The decline started on Friday and rates have now hit the lowest level since 9 September, as oversupply and a softer risk premium...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/veson-nautical-releases-2026-end-of-year-shipping-market-report-as-hormuz-crisis-reshapes-tanker-sector/"
+      "url": "https://www.hellenicshippingnews.com/mideast-gulf-freight-a-correction-not-a-collapse/"
     },
     {
-      "published": "2026-12-16T22:00:57+00:00",
-      "d": "16/12",
+      "published": "2026-12-17T22:00:57+00:00",
+      "d": "17/12",
       "s": "dry",
-      "t": "Baltic Dry Index Falls for 5th Day",
-      "x": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, retreated for a fifth straight session on Wednesday, falling by 0.3% to its lowest since December 3 at...",
+      "t": "Dry, container freight markets enter 2027 with momentum, not conviction",
+      "x": "Dry bulk and container markets enter 2027 from different starting points but share a common lesson: freight rates can rise sharply without stronger underlying demand. In both sectors, ship availability, route...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-5th-day/"
+      "url": "https://www.hellenicshippingnews.com/dry-container-freight-markets-enter-2027-with-momentum-not-conviction/"
     },
     {
-      "published": "2026-12-16T22:00:55+00:00",
-      "d": "16/12",
-      "s": "macro",
-      "t": "Fitch Ratings Revises Global Seaport Outlook to Neutral on Resilient Volumes",
-      "x": "Fitch Ratings has revised its sector outlook on global seaports to ‘neutral’ from ‘deteriorating’, reflecting resilient traffic despite geopolitical disruption, trade policy uncertainty, shifting trading patterns and...",
+      "published": "2026-12-17T22:00:55+00:00",
+      "d": "17/12",
+      "s": "dry",
+      "t": "Baltic Dry Index Falls for 6th Day",
+      "x": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, extended its decline into a sixth consecutive session on Thursday, falling by 0.6% to its lowest since...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/fitch-ratings-revises-global-seaport-outlook-to-neutral-on-resilient-volumes/"
+      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-6th-day-2/"
     },
     {
-      "published": "2026-12-16T22:00:53+00:00",
-      "d": "16/12",
+      "published": "2026-12-17T22:00:53+00:00",
+      "d": "17/12",
       "s": "product",
-      "t": "When is burning more fuel the smart call? Uni-Tankers case study",
-      "x": "Uni-Tankers has expanded its use of Wayfinder from six vessels in 2025 to its entire fleet, strengthening voyage planning and operational decision-making. The next step is to integrate the technology further into daily...",
+      "t": "US Gulf Coast ULSD export differentials hit lowest since 2010",
+      "x": "The US Gulf Coast ultra-low-sulfur diesel waterborne differential fell to a 6-cent/gal discount to the USGC pipeline benchmark on Dec. 15, the lowest level since Platts began the assessment in 2010, as record-high...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/when-is-burning-more-fuel-the-smart-call-uni-tankers-case-study/"
+      "url": "https://www.hellenicshippingnews.com/us-gulf-coast-ulsd-export-differentials-hit-lowest-since-2010/"
     },
     {
-      "published": "2026-12-16T22:00:51+00:00",
-      "d": "16/12",
-      "s": "product",
-      "t": "FUJAIRAH DATA: Oil product stockpiles climb 26% in one week to nine-month high",
-      "x": "Oil product stockpiles at the UAE’s Fujairah climbed 26% in the week to Dec. 14, led by a 48% rise in middle distillates, including diesel and jet fuel, according to Fujairah Oil Industry Zone data published Dec. 16...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-climb-26-in-one-week-to-nine-month-high/"
-    },
-    {
-      "published": "2026-12-16T22:00:49+00:00",
-      "d": "16/12",
+      "published": "2026-12-17T22:00:45+00:00",
+      "d": "17/12",
       "s": "macro",
-      "t": "ENGINE: Europe & Africa Bunker Fuel Availability Outlook",
-      "x": "Northwest Europe HSFO and VLSFO availability has tightened further in ARA ports, with lead times now longer than the 7-8 days advised last week. Loading delays at terminals have helped lengthen recommended lead times...",
+      "t": "Houthi Threats Cut Ships Waiting Off Jeddah Port by 40%, but the Port Keeps Working",
+      "x": "The Houthis Named Jeddah Port a Target Three Times in a Week Jeddah Islamic Port is Saudi Arabia’s main gateway on the Red Sea. It is run by the Saudi Ports Authority (Mawani) and handles about 130 million tons a year...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/engine-europe-africa-bunker-fuel-availability-outlook-212/"
+      "url": "https://www.hellenicshippingnews.com/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-but-the-port-keeps-working/"
     },
     {
-      "published": "2026-12-16T19:09:37+00:00",
-      "d": "16/12",
-      "s": "macro",
-      "t": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-      "x": "Georgia Ports Authority has ordered four additional electric ship-to-shore cranes from Finland’s Konecranes for Savannah’s Ocean Terminal, expanding its ability to work large containerships as a $1.6 billion...",
+      "published": "2026-12-17T20:40:00+00:00",
+      "d": "17/12",
+      "s": "dry",
+      "t": "Precious Shipping ramps up tanker push",
+      "x": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a...",
+      "su": "Splash247",
+      "url": "https://splash247.com/precious-shipping-ramps-up-tanker-push/"
+    },
+    {
+      "published": "2026-12-17T20:20:00+00:00",
+      "d": "17/12",
+      "s": "lpg",
+      "t": "BW LPG moves to buy chartered-in VLGC",
+      "x": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early...",
+      "su": "Splash247",
+      "url": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/"
+    },
+    {
+      "published": "2026-12-17T20:00:00+00:00",
+      "d": "17/12",
+      "s": "crude",
+      "t": "Seacon orders $42m chemical tanker pair in China",
+      "x": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner’s Singapore subsidiary has signed contracts with Qidong...",
+      "su": "Splash247",
+      "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/"
+    },
+    {
+      "published": "2026-12-17T19:00:00+00:00",
+      "d": "17/12",
+      "s": "lpg",
+      "t": "KSS Line scores $76m charter with Indonesian ammonia producer",
+      "x": "South Korean gas carrier owner KSS Line has secured a five-year charter with Indonesian ammonia producer PT Kaltim Parna Industri worth KRW102.53bn ($75.9m). The Seoul-listed company said the contract will run from...",
+      "su": "Splash247",
+      "url": "https://splash247.com/kss-line-scores-76m-charter-with-indonesian-ammonia-producer/"
+    },
+    {
+      "published": "2026-12-17T16:37:34+00:00",
+      "d": "17/12",
+      "s": "crude",
+      "t": "Iran Hits at Least Eight Oil Tankers in a Day",
+      "x": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/"
+      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
     },
     {
-      "published": "2026-12-16T17:29:11+00:00",
-      "d": "16/12",
-      "s": "macro",
-      "t": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
-      "x": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified...",
+      "published": "2026-12-17T16:13:46+00:00",
+      "d": "17/12",
+      "s": "crude",
+      "t": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
+      "x": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+      "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
     }
-  ],
-  "errors": [
-    "Splash247: mismatched tag: line 93, column 2"
   ]
 }
