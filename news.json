@@ -1,113 +1,116 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "items": [
     {
-      "published": "2026-12-17T22:00:59+00:00",
-      "d": "17/12",
-      "s": "macro",
-      "t": "Tanker Fleet Expansion Accelerates as Ageing Tonnage Raises Renewal Challenges",
-      "x": "A rapidly expanding tanker orderbook is set to drive substantial fleet growth through 2029, but an ageing fleet, limited recycling and sanctioned tonnage complicate the supply outlook. In its latest weekly report...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/tanker-fleet-expansion-accelerates-as-ageing-tonnage-raises-renewal-challenges/"
-    },
-    {
-      "published": "2026-12-17T22:00:59+00:00",
-      "d": "17/12",
+      "published": "2026-12-20T22:00:59+00:00",
+      "d": "20/12",
       "s": "crude",
-      "t": "Mideast Gulf freight: A correction, not a collapse",
-      "x": "MEG-China VLCC freight fell to $22.31/bbl on Monday, down $6.50/bbl in the last week. The decline started on Friday and rates have now hit the lowest level since 9 September, as oversupply and a softer risk premium...",
+      "t": "Russian Crude Exports Surge as Gulf Shipments Collapse, Reshaping Global Trade Flows",
+      "x": "Global seaborne crude trade contracted in 2026, as war disrupted Arabian Gulf exports, while Russian shipments climbed to five-year highs, strengthening Moscow’s position among leading suppliers. In its latest weekly...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/mideast-gulf-freight-a-correction-not-a-collapse/"
+      "url": "https://www.hellenicshippingnews.com/russian-crude-exports-surge-as-gulf-shipments-collapse-reshaping-global-trade-flows/"
     },
     {
-      "published": "2026-12-17T22:00:57+00:00",
-      "d": "17/12",
+      "published": "2026-12-20T22:00:58+00:00",
+      "d": "20/12",
+      "s": "crude",
+      "t": "Strait of Hormuz crisis: LNG traders expect shoulder-season demand crunch",
+      "x": "Gas prices fell on Monday following the latest peace deal reported between the US and Iran, which in theory should mean the re-opening of the Strait of Hormuz to oil and gas exports. But LNG markets remain nervous on...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/strait-of-hormuz-crisis-lng-traders-expect-shoulder-season-demand-crunch/"
+    },
+    {
+      "published": "2026-12-20T22:00:58+00:00",
+      "d": "20/12",
       "s": "dry",
-      "t": "Dry, container freight markets enter 2027 with momentum, not conviction",
-      "x": "Dry bulk and container markets enter 2027 from different starting points but share a common lesson: freight rates can rise sharply without stronger underlying demand. In both sectors, ship availability, route...",
+      "t": "Dry Bulk Shipping: Capezise Market Diverging",
+      "x": "Capesize A clear regional divide emerged in the Capesize market over the week, with the Pacific and South Atlantic providing the main sources of support, while continued weakness in the North Atlantic weighed on the...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/dry-container-freight-markets-enter-2027-with-momentum-not-conviction/"
+      "url": "https://www.hellenicshippingnews.com/dry-bulk-shipping-capezise-market-diverging-2o/"
     },
     {
-      "published": "2026-12-17T22:00:55+00:00",
-      "d": "17/12",
-      "s": "dry",
-      "t": "Baltic Dry Index Falls for 6th Day",
-      "x": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, extended its decline into a sixth consecutive session on Thursday, falling by 0.6% to its lowest since...",
+      "published": "2026-12-20T22:00:57+00:00",
+      "d": "20/12",
+      "s": "macro",
+      "t": "Why Seafarers Are Sent Home Sick, and What the Medical Record Can Tell Us",
+      "x": "Every medical repatriation begins as an ordinary case on board. A crew member reports symptoms, someone writes down what was said and observed, and advice is sought by radio, telephone or email. Whether the case ends...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-6th-day-2/"
+      "url": "https://www.hellenicshippingnews.com/why-seafarers-are-sent-home-sick-and-what-the-medical-record-can-tell-us/"
     },
     {
-      "published": "2026-12-17T22:00:53+00:00",
-      "d": "17/12",
+      "published": "2026-12-20T22:00:56+00:00",
+      "d": "20/12",
+      "s": "crude",
+      "t": "VLCC Market In Decline",
+      "x": "Clean LR2 The TC1 75kt MEG/Japan index edged up by four points this week to WS1079, with the corresponding Baltic round-trip TCE gaining $2,800 to $319,400/day. For the TC20 90kt MEG/UK-Continent run, the index...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/vlcc-market-in-decline/"
+    },
+    {
+      "published": "2026-12-20T22:00:54+00:00",
+      "d": "20/12",
       "s": "product",
-      "t": "US Gulf Coast ULSD export differentials hit lowest since 2010",
-      "x": "The US Gulf Coast ultra-low-sulfur diesel waterborne differential fell to a 6-cent/gal discount to the USGC pipeline benchmark on Dec. 15, the lowest level since Platts began the assessment in 2010, as record-high...",
+      "t": "EU ‘Loopholes’ Feed Russia’s Oil Trade",
+      "x": "Two years of EU and UK sanctions have not cut Europe out of Russia’s oil supply chain. European shipowners are still selling tankers into the shadow fleet, European gasoline is likely reaching Russia through a third...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/us-gulf-coast-ulsd-export-differentials-hit-lowest-since-2010/"
+      "url": "https://www.hellenicshippingnews.com/eu-loopholes-feed-russias-oil-trade/"
     },
     {
-      "published": "2026-12-17T22:00:45+00:00",
-      "d": "17/12",
-      "s": "macro",
-      "t": "Houthi Threats Cut Ships Waiting Off Jeddah Port by 40%, but the Port Keeps Working",
-      "x": "The Houthis Named Jeddah Port a Target Three Times in a Week Jeddah Islamic Port is Saudi Arabia’s main gateway on the Red Sea. It is run by the Saudi Ports Authority (Mawani) and handles about 130 million tons a year...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-but-the-port-keeps-working/"
+      "published": "2026-12-20T15:13:55+00:00",
+      "d": "20/12",
+      "s": "crude",
+      "t": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+      "x": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
     },
     {
-      "published": "2026-12-17T20:40:00+00:00",
-      "d": "17/12",
+      "published": "2026-12-20T02:39:09+00:00",
+      "d": "20/12",
       "s": "dry",
-      "t": "Precious Shipping ramps up tanker push",
-      "x": "Thailand’s Precious Shipping has stepped up its diversification into the tanker market in a big way, snapping up four modern MR product carriers for a combined $182.4m. The Khalid Hashim-led dry bulk owner revealed in a...",
-      "su": "Splash247",
-      "url": "https://splash247.com/precious-shipping-ramps-up-tanker-push/"
-    },
-    {
-      "published": "2026-12-17T20:20:00+00:00",
-      "d": "17/12",
-      "s": "lpg",
-      "t": "BW LPG moves to buy chartered-in VLGC",
-      "x": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early...",
-      "su": "Splash247",
-      "url": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/"
-    },
-    {
-      "published": "2026-12-17T20:00:00+00:00",
-      "d": "17/12",
-      "s": "crude",
-      "t": "Seacon orders $42m chemical tanker pair in China",
-      "x": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China. The Qingdao-based shipowner’s Singapore subsidiary has signed contracts with Qidong...",
-      "su": "Splash247",
-      "url": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/"
-    },
-    {
-      "published": "2026-12-17T19:00:00+00:00",
-      "d": "17/12",
-      "s": "lpg",
-      "t": "KSS Line scores $76m charter with Indonesian ammonia producer",
-      "x": "South Korean gas carrier owner KSS Line has secured a five-year charter with Indonesian ammonia producer PT Kaltim Parna Industri worth KRW102.53bn ($75.9m). The Seoul-listed company said the contract will run from...",
-      "su": "Splash247",
-      "url": "https://splash247.com/kss-line-scores-76m-charter-with-indonesian-ammonia-producer/"
-    },
-    {
-      "published": "2026-12-17T16:37:34+00:00",
-      "d": "17/12",
-      "s": "crude",
-      "t": "Iran Hits at Least Eight Oil Tankers in a Day",
-      "x": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security...",
+      "t": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+      "x": "Dec 19 (Reuters) – Yemen’s Iran-aligned Houthis threatened to strike Saudi Arabia’s Red Sea ports on Saturday after Saudi-led forces targeted Yemen’s port of Ras Isa. The Saudi-led coalition said it took action against...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
     },
     {
-      "published": "2026-12-17T16:13:46+00:00",
-      "d": "17/12",
-      "s": "crude",
-      "t": "Enterprise Abandons SPOT Offshore Oil Export Project, Surrenders Federal License",
-      "x": "Enterprise Products Partners has abandoned its proposed Sea Port Oil Terminal off Texas, surrendering the federal license for a facility designed to export up to 2 million barrels of crude...",
+      "published": "2026-12-19T18:55:49+00:00",
+      "d": "19/12",
+      "s": "macro",
+      "t": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+      "x": "DUBAI, Dec 19 (Reuters) – The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
+      "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+    },
+    {
+      "published": "2026-12-19T17:05:06+00:00",
+      "d": "19/12",
+      "s": "macro",
+      "t": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+      "x": "By Luiza Ilie BUCHAREST, Dec 19 (Reuters) – Two more merchant vessels were struck by drones in Romania’s territorial waters in the Black Sea late on Friday, Deputy Interior Minister Raed Arafat...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
+    },
+    {
+      "published": "2026-12-18T17:06:54+00:00",
+      "d": "18/12",
+      "s": "crude",
+      "t": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+      "x": "(Bloomberg) — The cost of insuring tankers to haul oil cargoes from the Persian Gulf is rising from already-elevated levels as Iran widens attacks on vessels in the region. War...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+    },
+    {
+      "published": "2026-12-18T17:00:56+00:00",
+      "d": "18/12",
+      "s": "macro",
+      "t": "EU Naval Forces Board Second Sanctioned Tanker in Gulf of Aden",
+      "x": "European Union naval forces boarded the sanctioned tanker MD Miranda in the Gulf of Aden on December 16 and confirmed it was operating without nationality, marking Operation Atalanta’s second flag-verification boarding...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/"
     }
+  ],
+  "errors": [
+    "Splash247: mismatched tag: line 93, column 2"
   ]
 }
