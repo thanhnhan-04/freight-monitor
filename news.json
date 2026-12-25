@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "published": "2026-12-23T22:00:59+00:00",
@@ -56,42 +56,6 @@
       "url": "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/"
     },
     {
-      "published": "2026-12-23T21:09:13+00:00",
-      "d": "23/12",
-      "s": "macro",
-      "t": "Yantian breaks 17m teu barrier amid inland cargo surge",
-      "x": "Hutchison Ports’ Yantian container terminal in southern China has handled more than 17m teu this year, with a growing inland logistics network and stronger cargo flows through Hong Kong helping push volumes to a new...",
-      "su": "Splash247",
-      "url": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/"
-    },
-    {
-      "published": "2026-12-23T20:54:21+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Sanctions now cover a fifth of global crude tanker capacity",
-      "x": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s...",
-      "su": "Splash247",
-      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
-    },
-    {
-      "published": "2026-12-23T20:40:17+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Cuba-bound shipping faces mounting US enforcement risks",
-      "x": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its...",
-      "su": "Splash247",
-      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/"
-    },
-    {
-      "published": "2026-12-23T20:31:18+00:00",
-      "d": "23/12",
-      "s": "product",
-      "t": "Great Eastern steps up tanker expansion with MR newbuild pair",
-      "x": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted...",
-      "su": "Splash247",
-      "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/"
-    },
-    {
       "published": "2026-12-23T18:36:43+00:00",
       "d": "23/12",
       "s": "macro",
@@ -108,6 +72,45 @@
       "x": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
       "su": "gCaptain",
       "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
+    },
+    {
+      "published": "2026-12-23T08:55:01+00:00",
+      "d": "23/12",
+      "s": "crude",
+      "t": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+      "x": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
+    },
+    {
+      "published": "2026-12-22T21:26:10+00:00",
+      "d": "22/12",
+      "s": "macro",
+      "t": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+      "x": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+    },
+    {
+      "published": "2026-12-22T20:19:08+00:00",
+      "d": "22/12",
+      "s": "macro",
+      "t": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+      "x": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/"
+    },
+    {
+      "published": "2026-12-22T20:09:49+00:00",
+      "d": "22/12",
+      "s": "crude",
+      "t": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+      "x": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/"
     }
+  ],
+  "errors": [
+    "Splash247: mismatched tag: line 93, column 2"
   ]
 }
