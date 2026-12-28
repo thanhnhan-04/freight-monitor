@@ -1,68 +1,95 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "items": [
     {
-      "published": "2026-12-23T22:00:59+00:00",
+      "published": "2026-12-27T22:00:58+00:00",
+      "d": "27/12",
+      "s": "dry",
+      "t": "Bulkers: Vessel Values Climb, Led by Capesize and Panamax Sectors",
+      "x": "The Bulker market in 2026 has been shaped by heightened geopolitical disruption, with the crisis at the Strait of Hormuz the dominant theme of the year. Conflict in the Middle East left Bulkers trapped in the Gulf...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/"
+    },
+    {
+      "published": "2026-12-27T22:00:58+00:00",
+      "d": "27/12",
+      "s": "macro",
+      "t": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains",
+      "x": "Asia-US container rates are expected to be mostly lower in 2027 after a short rise ahead of Lunar New Year, while liquid tanker rates are poised to remain strong as the Middle East conflict and geopolitical issues...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+    },
+    {
+      "published": "2026-12-27T22:00:56+00:00",
+      "d": "27/12",
+      "s": "macro",
+      "t": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban",
+      "x": "Tankers carrying Russian liquefied natural gas are racing to reach European Union ports before New Year’s Eve ahead of the bloc’s Jan. 1 ban on seaborne Russian LNG supplies, Bloomberg News reported on Saturday...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban/"
+    },
+    {
+      "published": "2026-12-27T22:00:48+00:00",
+      "d": "27/12",
+      "s": "macro",
+      "t": "IMO submission on practical implementation of local restrictions on grey water discharges",
+      "x": "A growing number of ports and coastal areas ban grey water discharges, even though the IMO does not regulate them. Many existing ships can’t hold grey water on board. In a paper to PPR 14, India and BIMCO call for local...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/imo-submission-on-practical-implementation-of-local-restrictions-on-grey-water-discharges/"
+    },
+    {
+      "published": "2026-12-27T22:00:46+00:00",
+      "d": "27/12",
+      "s": "macro",
+      "t": "GNSS Jamming and Spoofing: What We Need to Know",
+      "x": "Global Navigation Satellite Systems (GNSS) have transformed modern navigation. Continuous position, navigation and timing information (PNT) now supports much of the equipment found on a modern bridge, providing...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/gnss-jamming-and-spoofing-what-we-need-to-know/"
+    },
+    {
+      "published": "2026-12-27T22:00:40+00:00",
+      "d": "27/12",
+      "s": "lpg",
+      "t": "HD Korea Shipbuilding Tops 2026 Order Target",
+      "x": "HD Korea Shipbuilding & Offshore Engineering (009540) has exceeded its order target for this year, with gas carriers accounting for nearly half of the total workload. According to industry sources on Dec. 24, HD Korea...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/hd-korea-shipbuilding-tops-2026-order-target/"
+    },
+    {
+      "published": "2026-12-27T18:21:24+00:00",
+      "d": "27/12",
+      "s": "dry",
+      "t": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "x": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
+    },
+    {
+      "published": "2026-12-23T20:54:21+00:00",
+      "d": "23/12",
+      "s": "crude",
+      "t": "Sanctions now cover a fifth of global crude tanker capacity",
+      "x": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s...",
+      "su": "Splash247",
+      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
+    },
+    {
+      "published": "2026-12-23T20:40:17+00:00",
+      "d": "23/12",
+      "s": "crude",
+      "t": "Cuba-bound shipping faces mounting US enforcement risks",
+      "x": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its...",
+      "su": "Splash247",
+      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/"
+    },
+    {
+      "published": "2026-12-23T20:31:18+00:00",
       "d": "23/12",
       "s": "product",
-      "t": "Clean Tanker Freight Remains Elevated On Fragile Foundations",
-      "x": "The refined products tanker market is closing 2026 with a firmer undertone, but the apparent strength is uneven and does not necessarily signal a synchronized recovery. The Platts Clean Tanker Global Index stood above...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/"
-    },
-    {
-      "published": "2026-12-23T22:00:55+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "MEG VLCCs slide to pre-Petroline attack levels as USG MRs hit fresh peaks",
-      "x": "Dirty tanker rates were largely lower this week as an oversupplied MEG shuttle market drove VLCC TD3C down $8.44/bbl to $20.00/bbl, while weak Asian demand weighed on TD22. Suezmax TD20 fell on soft European demand...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks/"
-    },
-    {
-      "published": "2026-12-23T22:00:54+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Fearnleys Week 52 2026",
-      "x": "A big pre-Christmas rush with Saudi giant Bahri amongst others leading the charge, has stopped the rot and lifted VLCC rates. Source: Fearnleys A.S",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/fearnleys-week-52-2026/"
-    },
-    {
-      "published": "2026-12-23T22:00:49+00:00",
-      "d": "23/12",
-      "s": "dry",
-      "t": "87 Days From Colombia to Gladstone: How 413 Kilograms of Cocaine Reached Australia",
-      "x": "Australian authorities boarded a bulk carrier anchored 23 nautical miles off Gladstone, Queensland, and recovered 413 kilograms of cocaine in 14 bales hidden inside the ship’s wall cavities. Three people have been...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/87-days-from-colombia-to-gladstone-how-413-kilograms-of-cocaine-reached-australia/"
-    },
-    {
-      "published": "2026-12-23T22:00:45+00:00",
-      "d": "23/12",
-      "s": "macro",
-      "t": "Smart Ship Hub on its way to touch 900 contracted vessels as demand grows for integrated maritime intelligence",
-      "x": "Leading maritime intelligence platform Smart Ship Hub (SSH) technology is now on its way to being deployed to 900 vessels across shipowners, operators , charterers, marine insurers and ports, addressing the growing need...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/smart-ship-hub-on-its-way-to-touch-900-contracted-vessels-as-demand-grows-for-integrated-maritime-intelligence/"
-    },
-    {
-      "published": "2026-12-23T22:00:31+00:00",
-      "d": "23/12",
-      "s": "dry",
-      "t": "US to impose 100% tariff on anthracite coal imports",
-      "x": "The US will impose a 100% tariff on most anthracite coal imports as it looks to protect the domestic industry from economic and national security threats. US President Donald Trump proclaimed the new duty Dec. 21...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/us-to-impose-100-tariff-on-anthracite-coal-imports/"
-    },
-    {
-      "published": "2026-12-23T18:36:43+00:00",
-      "d": "23/12",
-      "s": "macro",
-      "t": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
-      "x": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/"
+      "t": "Great Eastern steps up tanker expansion with MR newbuild pair",
+      "x": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted...",
+      "su": "Splash247",
+      "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/"
     },
     {
       "published": "2026-12-23T16:45:43+00:00",
@@ -72,45 +99,6 @@
       "x": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
       "su": "gCaptain",
       "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
-    },
-    {
-      "published": "2026-12-23T08:55:01+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-      "x": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
-    },
-    {
-      "published": "2026-12-22T21:26:10+00:00",
-      "d": "22/12",
-      "s": "macro",
-      "t": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-      "x": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
-    },
-    {
-      "published": "2026-12-22T20:19:08+00:00",
-      "d": "22/12",
-      "s": "macro",
-      "t": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
-      "x": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/"
-    },
-    {
-      "published": "2026-12-22T20:09:49+00:00",
-      "d": "22/12",
-      "s": "crude",
-      "t": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
-      "x": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after October's record peaks and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/"
     }
-  ],
-  "errors": [
-    "Splash247: mismatched tag: line 93, column 2"
   ]
 }
