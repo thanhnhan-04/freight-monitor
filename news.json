@@ -1,59 +1,95 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "published": "2026-12-27T22:00:58+00:00",
-      "d": "27/12",
+      "published": "2026-12-28T22:00:59+00:00",
+      "d": "28/12",
+      "s": "crude",
+      "t": "MABUX: Bunker Market Expected to Trend Lower in 2027",
+      "x": "Looking back at 2026, the following key drivers can be identified as shaping global bunker market dynamics and influencing the development and restructuring of individual segments of the bunkering industry: – Middle...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/mabux-bunker-market-expected-to-trend-lower-in-2027/"
+    },
+    {
+      "published": "2026-12-28T22:00:57+00:00",
+      "d": "28/12",
+      "s": "macro",
+      "t": "RMI Registry Hosts Port State Control Seminar in Athens",
+      "x": "The Republic of the Marshall Islands (RMI) Registry continued its commitment to supporting safe vessel operation and fleetwide compliance with a port State control (PSC) Update seminar in Athens, Greece before the end...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/rmi-registry-hosts-port-state-control-seminar-in-athens/"
+    },
+    {
+      "published": "2026-12-28T22:00:57+00:00",
+      "d": "28/12",
       "s": "dry",
-      "t": "Bulkers: Vessel Values Climb, Led by Capesize and Panamax Sectors",
-      "x": "The Bulker market in 2026 has been shaped by heightened geopolitical disruption, with the crisis at the Strait of Hormuz the dominant theme of the year. Conflict in the Middle East left Bulkers trapped in the Gulf...",
+      "t": "US-India Coal Deal Could Boost Panamax Employment",
+      "x": "The recently announced US–India trade deal is likely to strengthen Panamax trade if India sources most of its coal from the US. Following the recent trade agreement between the US and India, the US indicated that India...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/"
+      "url": "https://www.hellenicshippingnews.com/us-india-coal-deal-could-boost-panamax-employment/"
     },
     {
-      "published": "2026-12-27T22:00:58+00:00",
-      "d": "27/12",
+      "published": "2026-12-28T22:00:55+00:00",
+      "d": "28/12",
+      "s": "dry",
+      "t": "South America Grain Freight Ends The Year Well Above Expectations",
+      "x": "On 30 September, the tradable forward curve1 had Santos to Egypt grain freight falling almost $5/t between October and December. The fall never came. Santos to Egypt spot rates on a 55,000-tonne (±10%) Ultramax cargo...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/south-america-grain-freight-ends-the-year-well-above-expectations/"
+    },
+    {
+      "published": "2026-12-28T22:00:53+00:00",
+      "d": "28/12",
       "s": "macro",
-      "t": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains",
-      "x": "Asia-US container rates are expected to be mostly lower in 2027 after a short rise ahead of Lunar New Year, while liquid tanker rates are poised to remain strong as the Middle East conflict and geopolitical issues...",
+      "t": "Korean shipbuilders face capacity dilemma as China captures more orders",
+      "x": "As the global fleet ages, demand for replacement vessels is expected to increase, but capacity constraints at major Korean shipyards could limit their ability to capture new orders. High freight rates have encouraged...",
       "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/"
+      "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-face-capacity-dilemma-as-china-captures-more-orders/"
     },
     {
-      "published": "2026-12-27T22:00:56+00:00",
-      "d": "27/12",
+      "published": "2026-12-28T22:00:50+00:00",
+      "d": "28/12",
+      "s": "dry",
+      "t": "Xclusiv Shipbrokers Weekly 28th December 2026",
+      "x": "Twenty-three additional vessel sales hardly seem enough to define a year in the dry bulk secondhand market. Yet, behind this relatively Source: Xclusiv Shipbrokers Inc.",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/xclusiv-shipbrokers-weekly-28th-december-2026/"
+    },
+    {
+      "published": "2026-12-28T20:09:24+00:00",
+      "d": "28/12",
       "s": "macro",
-      "t": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban",
-      "x": "Tankers carrying Russian liquefied natural gas are racing to reach European Union ports before New Year’s Eve ahead of the bloc’s Jan. 1 ban on seaborne Russian LNG supplies, Bloomberg News reported on Saturday...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban/"
+      "t": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+      "x": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/"
     },
     {
-      "published": "2026-12-27T22:00:48+00:00",
-      "d": "27/12",
-      "s": "macro",
-      "t": "IMO submission on practical implementation of local restrictions on grey water discharges",
-      "x": "A growing number of ports and coastal areas ban grey water discharges, even though the IMO does not regulate them. Many existing ships can’t hold grey water on board. In a paper to PPR 14, India and BIMCO call for local...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/imo-submission-on-practical-implementation-of-local-restrictions-on-grey-water-discharges/"
+      "published": "2026-12-28T17:15:12+00:00",
+      "d": "28/12",
+      "s": "crude",
+      "t": "Top Ships cashes in on sole suezmax",
+      "x": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering...",
+      "su": "Splash247",
+      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
     },
     {
-      "published": "2026-12-27T22:00:46+00:00",
-      "d": "27/12",
-      "s": "macro",
-      "t": "GNSS Jamming and Spoofing: What We Need to Know",
-      "x": "Global Navigation Satellite Systems (GNSS) have transformed modern navigation. Continuous position, navigation and timing information (PNT) now supports much of the equipment found on a modern bridge, providing...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/gnss-jamming-and-spoofing-what-we-need-to-know/"
+      "published": "2026-12-28T15:40:13+00:00",
+      "d": "28/12",
+      "s": "crude",
+      "t": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
+      "x": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/"
     },
     {
-      "published": "2026-12-27T22:00:40+00:00",
-      "d": "27/12",
+      "published": "2026-12-28T08:01:01+00:00",
+      "d": "28/12",
       "s": "lpg",
-      "t": "HD Korea Shipbuilding Tops 2026 Order Target",
-      "x": "HD Korea Shipbuilding & Offshore Engineering (009540) has exceeded its order target for this year, with gas carriers accounting for nearly half of the total workload. According to industry sources on Dec. 24, HD Korea...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/hd-korea-shipbuilding-tops-2026-order-target/"
+      "t": "ADNOC L&S splashes $525m on VLGC quartet",
+      "x": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company...",
+      "su": "Splash247",
+      "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/"
     },
     {
       "published": "2026-12-27T18:21:24+00:00",
@@ -63,42 +99,6 @@
       "x": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
       "su": "gCaptain",
       "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
-    },
-    {
-      "published": "2026-12-23T20:54:21+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Sanctions now cover a fifth of global crude tanker capacity",
-      "x": "A fifth of the world’s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping’s...",
-      "su": "Splash247",
-      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
-    },
-    {
-      "published": "2026-12-23T20:40:17+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Cuba-bound shipping faces mounting US enforcement risks",
-      "x": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its...",
-      "su": "Splash247",
-      "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/"
-    },
-    {
-      "published": "2026-12-23T20:31:18+00:00",
-      "d": "23/12",
-      "s": "product",
-      "t": "Great Eastern steps up tanker expansion with MR newbuild pair",
-      "x": "India’s Great Eastern Shipping has stepped up its tanker fleet expansion with a deal to acquire two MR product tanker newbuildings. The Mumbai-listed shipowner revealed in a stock exchange filing that it had contracted...",
-      "su": "Splash247",
-      "url": "https://splash247.com/great-eastern-steps-up-tanker-expansion-with-mr-newbuild-pair/"
-    },
-    {
-      "published": "2026-12-23T16:45:43+00:00",
-      "d": "23/12",
-      "s": "crude",
-      "t": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
-      "x": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/"
     }
   ]
 }
