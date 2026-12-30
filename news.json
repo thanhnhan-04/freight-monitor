@@ -1,68 +1,104 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "published": "2026-12-28T22:00:59+00:00",
-      "d": "28/12",
-      "s": "crude",
-      "t": "MABUX: Bunker Market Expected to Trend Lower in 2027",
-      "x": "Looking back at 2026, the following key drivers can be identified as shaping global bunker market dynamics and influencing the development and restructuring of individual segments of the bunkering industry: – Middle...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/mabux-bunker-market-expected-to-trend-lower-in-2027/"
-    },
-    {
-      "published": "2026-12-28T22:00:57+00:00",
-      "d": "28/12",
+      "published": "2026-12-29T23:55:41+00:00",
+      "d": "29/12",
       "s": "macro",
-      "t": "RMI Registry Hosts Port State Control Seminar in Athens",
-      "x": "The Republic of the Marshall Islands (RMI) Registry continued its commitment to supporting safe vessel operation and fleetwide compliance with a port State control (PSC) Update seminar in Athens, Greece before the end...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/rmi-registry-hosts-port-state-control-seminar-in-athens/"
-    },
-    {
-      "published": "2026-12-28T22:00:57+00:00",
-      "d": "28/12",
-      "s": "dry",
-      "t": "US-India Coal Deal Could Boost Panamax Employment",
-      "x": "The recently announced US–India trade deal is likely to strengthen Panamax trade if India sources most of its coal from the US. Following the recent trade agreement between the US and India, the US indicated that India...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/us-india-coal-deal-could-boost-panamax-employment/"
-    },
-    {
-      "published": "2026-12-28T22:00:55+00:00",
-      "d": "28/12",
-      "s": "dry",
-      "t": "South America Grain Freight Ends The Year Well Above Expectations",
-      "x": "On 30 September, the tradable forward curve1 had Santos to Egypt grain freight falling almost $5/t between October and December. The fall never came. Santos to Egypt spot rates on a 55,000-tonne (±10%) Ultramax cargo...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/south-america-grain-freight-ends-the-year-well-above-expectations/"
-    },
-    {
-      "published": "2026-12-28T22:00:53+00:00",
-      "d": "28/12",
-      "s": "macro",
-      "t": "Korean shipbuilders face capacity dilemma as China captures more orders",
-      "x": "As the global fleet ages, demand for replacement vessels is expected to increase, but capacity constraints at major Korean shipyards could limit their ability to capture new orders. High freight rates have encouraged...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-face-capacity-dilemma-as-china-captures-more-orders/"
-    },
-    {
-      "published": "2026-12-28T22:00:50+00:00",
-      "d": "28/12",
-      "s": "dry",
-      "t": "Xclusiv Shipbrokers Weekly 28th December 2026",
-      "x": "Twenty-three additional vessel sales hardly seem enough to define a year in the dry bulk secondhand market. Yet, behind this relatively Source: Xclusiv Shipbrokers Inc.",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/xclusiv-shipbrokers-weekly-28th-december-2026/"
-    },
-    {
-      "published": "2026-12-28T20:09:24+00:00",
-      "d": "28/12",
-      "s": "macro",
-      "t": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
-      "x": "The Trump administration is citing the security of American energy exports as part of its justification for Monday’s military strikes on Cuba, highlighting the island’s strategic position alongside shipping lanes...",
+      "t": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+      "x": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
       "su": "gCaptain",
-      "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/"
+      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
+    },
+    {
+      "published": "2026-12-29T22:00:59+00:00",
+      "d": "29/12",
+      "s": "crude",
+      "t": "US strikes on Cuba raise risks for Gulf Coast energy shipping",
+      "x": "US military strikes on Cuba have raised the prospect of higher shipping and insurance costs for LNG, crude and refined products leaving the US Gulf Coast, as traders assess whether an escalation could threaten...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/us-strikes-on-cuba-raise-risks-for-gulf-coast-energy-shipping/"
+    },
+    {
+      "published": "2026-12-29T22:00:59+00:00",
+      "d": "29/12",
+      "s": "dry",
+      "t": "Cuba Tensions: Implications for Dry Bulk Shipping",
+      "x": "Cuba’s direct dry bulk trade is negligible, but escalating US-Cuba tensions have raised concerns over sanctions exposure and the security of shipping routes linking the US Gulf with global markets. In its latest report...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/cuba-tensions-implications-for-dry-bulk-shipping/"
+    },
+    {
+      "published": "2026-12-29T22:00:58+00:00",
+      "d": "29/12",
+      "s": "crude",
+      "t": "Tankers: Historic Rally in Freight Rates and Asset Values Amid Strait of Hormuz Crisis",
+      "x": "The Tanker market in 2026 has been defined by the Strait of Hormuz crisis, which reshaped conditions across the sales and purchase landscape, newbuilding orderbook, and demolition activity. The closure of the Strait in...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/tankers-historic-rally-in-freight-rates-and-asset-values-amid-strait-of-hormuz-crisis/"
+    },
+    {
+      "published": "2026-12-29T22:00:57+00:00",
+      "d": "29/12",
+      "s": "macro",
+      "t": "Who surrenders the carbon? The BIMCO ETS allowances clause in plain English",
+      "x": "Since 1 January 2024 the EU Emissions Trading System has covered carbon dioxide from large ships calling at EU ports. From 2026 it also covers methane and nitrous oxide [1]. For a time charter the practical question is...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/who-surrenders-the-carbon-the-bimco-ets-allowances-clause-in-plain-english/"
+    },
+    {
+      "published": "2026-12-29T22:00:55+00:00",
+      "d": "29/12",
+      "s": "crude",
+      "t": "UANI: At least 53 tankers carrying Iranian oil remain off Iran’s coast",
+      "x": "The maritime security environment across the region remains highly volatile. Increased Iranian attacks continue to threaten commercial shipping in the Strait of Hormuz, while U.S. naval forces enforce a maritime...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/uani-at-least-53-tankers-carrying-iranian-oil-remain-off-irans-coast/"
+    },
+    {
+      "published": "2026-12-29T22:00:49+00:00",
+      "d": "29/12",
+      "s": "macro",
+      "t": "Container freight rates stay high as shipping industry fears oversupply",
+      "x": "Global container freight rates have maintained their momentum through the traditionally slow fourth quarter, reaching a record high for the first time in 4 years and 5 months. Rising rates are supporting short-term...",
+      "su": "Hellenic Shipping News",
+      "url": "https://www.hellenicshippingnews.com/container-freight-rates-stay-high-as-shipping-industry-fears-oversupply/"
+    },
+    {
+      "published": "2026-12-29T20:23:25+00:00",
+      "d": "29/12",
+      "s": "crude",
+      "t": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+      "x": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
+    },
+    {
+      "published": "2026-12-29T16:19:50+00:00",
+      "d": "29/12",
+      "s": "macro",
+      "t": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+      "x": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and Long...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/"
+    },
+    {
+      "published": "2026-12-29T16:08:35+00:00",
+      "d": "29/12",
+      "s": "crude",
+      "t": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+      "x": "Qatar’s liquefied natural gas shipping fleet is coming under increasingly frequent attack as Iran’s campaign against commercial shipping intensifies in the final days of 2026, with another Nakilat LNG carrier...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/"
+    },
+    {
+      "published": "2026-12-29T08:56:22+00:00",
+      "d": "29/12",
+      "s": "crude",
+      "t": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+      "x": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from...",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
     },
     {
       "published": "2026-12-28T17:15:12+00:00",
@@ -72,33 +108,6 @@
       "x": "Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering...",
       "su": "Splash247",
       "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
-    },
-    {
-      "published": "2026-12-28T15:40:13+00:00",
-      "d": "28/12",
-      "s": "crude",
-      "t": "COSCO Shareholders Approve Massive 36-Supertanker Fleet Expansion",
-      "x": "China’s COSCO Shipping Energy Transportation has secured shareholder approval for a major fleet expansion involving 36 new very large crude carriers (VLCCs), strengthening its position among the world’s largest oil...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/cosco-shareholders-approve-massive-36-supertanker-fleet-expansion/"
-    },
-    {
-      "published": "2026-12-28T08:01:01+00:00",
-      "d": "28/12",
-      "s": "lpg",
-      "t": "ADNOC L&S splashes $525m on VLGC quartet",
-      "x": "Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company...",
-      "su": "Splash247",
-      "url": "https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/"
-    },
-    {
-      "published": "2026-12-27T18:21:24+00:00",
-      "d": "27/12",
-      "s": "dry",
-      "t": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-      "x": "The Saudi-led military coalition in Yemen has targeted four vessels accused of smuggling supplies to the Iran-backed Houthis through the Red Sea port of Ras Isa. Coalition spokesperson Major General...",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
     }
   ]
 }

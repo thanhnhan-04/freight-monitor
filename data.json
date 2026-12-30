@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:40:34Z",
+  "updated": "2026-12-30T04:41:15Z",
   "series": [
     {
       "key": "rwtc",
@@ -23,28 +23,19 @@
       "key": "wcestus1",
       "name": "Tồn kho dầu thô Mỹ",
       "unit": "nghìn bbl",
-      "value": 423309.0,
-      "date": "2026-12-18",
-      "chg": 828.0,
-      "chgPct": 0.2
+      "error": "The read operation timed out"
     },
     {
       "key": "wgtstus1",
       "name": "Tồn kho xăng Mỹ",
       "unit": "nghìn bbl",
-      "value": 227221.0,
-      "date": "2026-12-18",
-      "chg": 877.0,
-      "chgPct": 0.39
+      "error": "The read operation timed out"
     },
     {
       "key": "wdistus1",
       "name": "Tồn kho diesel/distillate Mỹ",
       "unit": "nghìn bbl",
-      "value": 115001.0,
-      "date": "2026-12-18",
-      "chg": 1661.0,
-      "chgPct": 1.47
+      "error": "The read operation timed out"
     },
     {
       "key": "wprstus1",
