@@ -1,6 +1,15 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
+    {
+      "published": "2026-12-31T12:48:12+00:00",
+      "d": "31/12",
+      "s": "macro",
+      "t": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+      "x": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+      "su": "gCaptain",
+      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/"
+    },
     {
       "published": "2026-12-30T22:00:59+00:00",
       "d": "30/12",
@@ -47,15 +56,6 @@
       "url": "https://www.hellenicshippingnews.com/top-ships-inc-announces-increase-of-net-asset-value-to-479-8-million-a-33-6-increase-from-the-previously-reported-nav/"
     },
     {
-      "published": "2026-12-30T22:00:29+00:00",
-      "d": "30/12",
-      "s": "macro",
-      "t": "Jazan danger alert ends but threats to Saudi oil and ports remain",
-      "x": "Saudi civil defence authorities said on Wednesday a threat in the southern region of Jazan had passed, minutes after an alert against potential danger, amid threats by Yemen’s Iran-aligned Houthis against Saudi energy...",
-      "su": "Hellenic Shipping News",
-      "url": "https://www.hellenicshippingnews.com/jazan-danger-alert-ends-but-threats-to-saudi-oil-and-ports-remain/"
-    },
-    {
       "published": "2026-12-30T09:59:04+00:00",
       "d": "30/12",
       "s": "crude",
@@ -63,15 +63,6 @@
       "x": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from...",
       "su": "gCaptain",
       "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
-    },
-    {
-      "published": "2026-12-29T20:23:25+00:00",
-      "d": "29/12",
-      "s": "crude",
-      "t": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
-      "x": "A drone attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz killed an Indian seafarer, India said on Tuesday, as tensions continue to escalate in the Middle East.",
-      "su": "gCaptain",
-      "url": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
     }
   ]
 }
